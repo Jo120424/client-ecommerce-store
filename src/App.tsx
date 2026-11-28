@@ -90,7 +90,7 @@ export const AppContent: React.FC = () => {
 
 export default function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <CurrencyProvider>
         <ToastProvider>
           <CartProvider>
