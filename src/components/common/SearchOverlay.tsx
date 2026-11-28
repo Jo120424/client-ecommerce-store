@@ -75,13 +75,13 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-[#FFFDF7]/95 backdrop-blur-md animate-fade-in">
+    <div className="fixed inset-0 z-50 flex flex-col bg-[#FFFDF5]/95 backdrop-blur-md animate-fade-in">
       {/* Top Bar with Search Input */}
       <div className="max-w-4xl w-full mx-auto px-4 pt-8 pb-4">
         <div className="flex justify-end mb-2">
           <button
             onClick={onClose}
-            className="p-2 text-[#3B0764] hover:text-[#3B0764] hover:bg-[#FEF9C3] rounded-full transition-colors flex items-center gap-1 text-xs uppercase font-medium tracking-wider"
+            className="p-2 text-[#1C1917] hover:text-[#1C1917] hover:bg-[#FEF9C3] rounded-full transition-colors flex items-center gap-1 text-xs uppercase font-medium tracking-wider"
           >
             <span>Close (ESC)</span>
             <X className="w-5 h-5" />
@@ -96,20 +96,20 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by weave, fabric, color, or motif (e.g., Kanjivaram, Emerald Green, Brocade)..."
-            className="w-full pl-14 pr-24 py-4 text-base sm:text-lg bg-white border-2 border-[#FCE762] rounded-sm focus:outline-none focus:ring-2 focus:ring-[#6D28D9] text-[#3B0764] placeholder-[#201355]/40 shadow-lg"
+            className="w-full pl-14 pr-24 py-4 text-base sm:text-lg bg-white border-2 border-[#FCE762] rounded-sm focus:outline-none focus:ring-2 focus:ring-[#FACC15] text-[#1C1917] placeholder-[#1C1917]/40 shadow-lg"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="absolute right-14 top-1/2 -translate-y-1/2 text-xs text-[#3B0764]/50 hover:text-[#3B0764]"
+              className="absolute right-14 top-1/2 -translate-y-1/2 text-xs text-[#1C1917]/50 hover:text-[#1C1917]"
             >
               Clear
             </button>
           )}
           <button
             type="submit"
-            className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#6D28D9] hover:bg-[#7C3AED] text-[#FFFDF7] p-2 rounded text-xs transition-colors"
+            className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#CA8A04] hover:bg-[#B45309] text-[#FFFDF5] p-2 rounded text-xs transition-colors"
             title="Search"
           >
             <ArrowRight className="w-4 h-4 text-[#FCE762]" />
@@ -118,7 +118,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
 
         {/* Popular Trending Tags */}
         <div className="mt-4 flex items-center gap-2 flex-wrap">
-          <span className="text-xs font-semibold text-[#3B0764] flex items-center gap-1 uppercase tracking-wider">
+          <span className="text-xs font-semibold text-[#1C1917] flex items-center gap-1 uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5 text-[#FCE762]" />
             Trending:
           </span>
@@ -129,7 +129,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
                 setQuery(tag);
                 inputRef.current?.focus();
               }}
-              className="text-xs bg-white border border-[#FCE762]/40 hover:border-[#6D28D9] hover:text-[#3B0764] px-2.5 py-1 rounded transition-colors text-[#3B0764]"
+              className="text-xs bg-white border border-[#FCE762]/40 hover:border-[#CA8A04] hover:text-[#1C1917] px-2.5 py-1 rounded transition-colors text-[#1C1917]"
             >
               {tag}
             </button>
@@ -142,7 +142,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
         {query.trim() && (
           <div>
             <div className="flex items-center justify-between pb-3 border-b border-[#FCE762]/20 mb-4">
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#3B0764]">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#1C1917]">
                 Found {filteredProducts.length} Heirloom Matches
               </span>
               <button
@@ -154,7 +154,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
             </div>
 
             {filteredProducts.length === 0 ? (
-              <div className="text-center py-12 text-[#3B0764]/60">
+              <div className="text-center py-12 text-[#1C1917]/60">
                 <p className="text-base font-serif">No matching sarees found for "{query}".</p>
                 <p className="text-xs mt-1">Try exploring Kanjivaram, Banarasi, or Pure Silk.</p>
               </div>
@@ -164,7 +164,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
                   <div
                     key={p.id}
                     onClick={() => handleProductClick(p.id)}
-                    className="flex gap-3 p-2.5 bg-white rounded border border-[#FCE762]/30 hover:border-[#6D28D9] hover:shadow-md transition-all cursor-pointer group"
+                    className="flex gap-3 p-2.5 bg-white rounded border border-[#FCE762]/30 hover:border-[#CA8A04] hover:shadow-md transition-all cursor-pointer group"
                   >
                     <img
                       src={p.images[0]}
@@ -173,15 +173,15 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
                     />
                     <div className="flex-1 flex flex-col justify-between">
                       <div>
-                        <p className="text-[10px] text-[#3B0764] font-semibold uppercase">
+                        <p className="text-[10px] text-[#1C1917] font-semibold uppercase">
                           {p.category}
                         </p>
-                        <h4 className="font-serif text-sm font-bold text-[#3B0764] group-hover:text-[#3B0764] line-clamp-1">
+                        <h4 className="font-serif text-sm font-bold text-[#1C1917] group-hover:text-[#1C1917] line-clamp-1">
                           {p.name}
                         </h4>
-                        <p className="text-[11px] text-[#3B0764]/60 line-clamp-1">{p.fabric}</p>
+                        <p className="text-[11px] text-[#1C1917]/60 line-clamp-1">{p.fabric}</p>
                       </div>
-                      <span className="font-serif text-sm font-bold text-[#3B0764]">
+                      <span className="font-serif text-sm font-bold text-[#1C1917]">
                         {formatPrice(p.price)}
                       </span>
                     </div>

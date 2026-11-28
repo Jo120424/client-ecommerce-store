@@ -45,10 +45,10 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
             key={toast.id}
             className={`pointer-events-auto transform transition-all duration-300 ease-out flex items-start gap-3 p-4 rounded-md shadow-2xl border ${
               toast.type === "success"
-                ? "bg-[#6D28D9] text-[#FFFDF7] border-[#FCE762]"
+                ? "bg-[#CA8A04] text-[#FFFDF5] border-[#FCE762]"
                 : toast.type === "warning"
-                ? "bg-[#6D28D9] text-[#FFFDF7] border-[#FFB17A]"
-                : "bg-[#6D28D9] text-[#FFFDF7] border-[#FCE762]"
+                ? "bg-[#CA8A04] text-[#FFFDF5] border-[#FFB17A]"
+                : "bg-[#CA8A04] text-[#FFFDF5] border-[#FCE762]"
             }`}
           >
             <div className="mt-0.5 flex-shrink-0 text-[#FCE762]">
@@ -59,12 +59,12 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
             <div className="flex-1">
               <p className="text-sm font-medium tracking-wide">{toast.message}</p>
               {toast.subtitle && (
-                <p className="text-xs text-[#FFFDF7]/80 mt-0.5">{toast.subtitle}</p>
+                <p className="text-xs text-[#FFFDF5]/80 mt-0.5">{toast.subtitle}</p>
               )}
             </div>
             <button
               onClick={() => removeToast(toast.id)}
-              className="text-[#FFFDF7]/60 hover:text-[#FFFDF7] transition-colors"
+              className="text-[#FFFDF5]/60 hover:text-[#FFFDF5] transition-colors"
               aria-label="Close"
             >
               <X className="w-4 h-4" />

@@ -24,11 +24,11 @@ export const AnnouncementBar: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#FCE762] text-[#3B0764] text-xs py-2 px-4 border-b border-[#EAB308] relative z-40 transition-colors shadow-sm">
+    <div className="bg-[#FCE762] text-[#1C1917] text-xs py-2 px-4 border-b border-[#EAB308] relative z-40 transition-colors shadow-sm">
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 font-semibold">
         {/* Left: Silk Mark Assurance Pill */}
-        <div className="hidden lg:flex items-center gap-1.5 text-[#6D28D9] font-bold tracking-wider">
-          <ShieldCheck className="w-3.5 h-3.5 text-[#6D28D9]" />
+        <div className="hidden lg:flex items-center gap-1.5 text-[#92400E] font-bold tracking-wider">
+          <ShieldCheck className="w-3.5 h-3.5 text-[#92400E]" />
           <span>SILK MARK CERTIFIED HEIRLOOMS</span>
         </div>
 
@@ -36,7 +36,7 @@ export const AnnouncementBar: React.FC = () => {
         <div className="flex-1 flex items-center justify-center gap-2 overflow-hidden">
           <button
             onClick={handlePrev}
-            className="p-1 hover:text-[#6D28D9] transition-colors focus:outline-none"
+            className="p-1 hover:text-[#92400E] transition-colors focus:outline-none"
             aria-label="Previous announcement"
           >
             <ChevronLeft className="w-3.5 h-3.5" />
@@ -48,7 +48,7 @@ export const AnnouncementBar: React.FC = () => {
 
           <button
             onClick={handleNext}
-            className="p-1 hover:text-[#6D28D9] transition-colors focus:outline-none"
+            className="p-1 hover:text-[#92400E] transition-colors focus:outline-none"
             aria-label="Next announcement"
           >
             <ChevronRight className="w-3.5 h-3.5" />
@@ -57,15 +57,15 @@ export const AnnouncementBar: React.FC = () => {
 
         {/* Right: Currency Selector */}
         <div className="flex items-center gap-2">
-          <Globe className="w-3.5 h-3.5 text-[#6D28D9]" />
+          <Globe className="w-3.5 h-3.5 text-[#92400E]" />
           <select
             value={currentCurrency.code}
             onChange={(e) => setCurrencyByCode(e.target.value)}
-            className="bg-[#FCE762] text-[#3B0764] text-xs border border-[#3B0764]/30 rounded px-1.5 py-0.5 focus:outline-none focus:border-[#6D28D9] cursor-pointer font-bold"
+            className="bg-[#FCE762] text-[#1C1917] text-xs border border-[#1C1917]/30 rounded px-1.5 py-0.5 focus:outline-none focus:border-[#CA8A04] cursor-pointer font-bold"
             aria-label="Select Currency"
           >
             {currencies.map((curr) => (
-              <option key={curr.code} value={curr.code} className="bg-[#6D28D9] text-white">
+              <option key={curr.code} value={curr.code} className="bg-[#CA8A04] text-white">
                 {curr.code} ({curr.symbol})
               </option>
             ))}

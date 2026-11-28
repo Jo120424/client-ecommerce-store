@@ -10,7 +10,7 @@ export const PRODUCTS_DATA: Product[] = [
     categorySlug: "kanjivaram-silk-sarees",
     fabric: "100% Pure Mulberry Silk (3-Ply)",
     color: "Crimson Maroon & Antique Gold",
-    colorHex: "#201355",
+    colorHex: "#1C1917",
     price: 38500,
     originalPrice: 45000,
     discountPercentage: 14,

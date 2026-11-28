@@ -36,21 +36,21 @@ const LOOKBOOK_IMAGES = [
 
 export const InstagramLookbook: React.FC = () => {
   return (
-    <section className="py-20 bg-[#FFFDF7] border-b border-[#FCE762]/20">
+    <section className="py-20 bg-[#FFFDF5] border-b border-[#FCE762]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9] flex items-center justify-center gap-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#CA8A04] flex items-center justify-center gap-2">
             <span className="text-[#FFB17A]">✦</span>
             <span>Real Brides & Connoisseurs</span>
             <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#3B0764]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1C1917]">
             #VanyaHeritageHeirlooms
           </h2>
           <div className="w-16 h-0.5 bg-[#FFB17A] mx-auto" />
-          <p className="text-xs text-[#3B0764]/70 font-light">
+          <p className="text-xs text-[#1C1917]/70 font-light">
             Tag us to be featured in our seasonal atelier editorial archive.
           </p>
         </div>
@@ -68,7 +68,7 @@ export const InstagramLookbook: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-[#6D28D9]/75 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-3 text-center text-white">
+              <div className="absolute inset-0 bg-[#CA8A04]/75 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-3 text-center text-white">
                 <Camera className="w-5 h-5 text-[#FCE762] mb-1.5" />
                 <p className="text-[10px] line-clamp-2 font-medium">{item.caption}</p>
                 <div className="flex items-center gap-1 text-[11px] text-[#FCE762] mt-2 font-semibold">

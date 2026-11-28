@@ -58,21 +58,21 @@ export const CartPage: React.FC = () => {
   if (cart.length === 0) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-24 text-center space-y-6">
-        <div className="w-20 h-20 rounded-full bg-[#FEF9C3] border-2 border-[#FCE762] mx-auto flex items-center justify-center text-[#3B0764]">
+        <div className="w-20 h-20 rounded-full bg-[#FEF9C3] border-2 border-[#FCE762] mx-auto flex items-center justify-center text-[#1C1917]">
           <ShoppingBag className="w-10 h-10" />
         </div>
         <div className="space-y-2">
-          <h2 className="font-serif text-3xl font-bold text-[#3B0764]">
+          <h2 className="font-serif text-3xl font-bold text-[#1C1917]">
             Your Shopping Bag is Currently Empty
           </h2>
-          <p className="text-sm text-[#3B0764]/70 max-w-md mx-auto font-light leading-relaxed">
+          <p className="text-sm text-[#1C1917]/70 max-w-md mx-auto font-light leading-relaxed">
             Every thread woven with patience and certified Silk Mark authenticity. Explore our curated collections to select your sacred celebration saree.
           </p>
         </div>
         <div>
           <Link
             to="/shop"
-            className="inline-flex items-center gap-2 bg-[#6D28D9] hover:bg-[#7C3AED] text-[#FFFDF7] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] shadow-lg transition-colors"
+            className="inline-flex items-center gap-2 bg-[#CA8A04] hover:bg-[#B45309] text-[#FFFDF5] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] shadow-lg transition-colors"
           >
             <span>Explore Handwoven Catalogue</span>
             <ArrowRight className="w-4 h-4 text-[#FCE762]" />
@@ -83,21 +83,21 @@ export const CartPage: React.FC = () => {
   }
 
   return (
-    <div className="bg-[#FFFDF7] min-h-screen pb-24">
+    <div className="bg-[#FFFDF5] min-h-screen pb-24">
       {/* Page Header */}
       <div className="bg-[#FEF9C3] border-b border-[#FCE762]/30 py-8 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#3B0764]">
+            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#1C1917]">
               Shopping Bag & Troussau Summary
             </h1>
-            <p className="text-xs text-[#3B0764]/70 mt-0.5">
+            <p className="text-xs text-[#1C1917]/70 mt-0.5">
               Review your handloom selections before entering demonstration checkout.
             </p>
           </div>
           <Link
             to="/shop"
-            className="text-xs font-semibold uppercase tracking-wider text-[#3B0764] hover:underline flex items-center gap-1"
+            className="text-xs font-semibold uppercase tracking-wider text-[#1C1917] hover:underline flex items-center gap-1"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Continue Shopping</span>
@@ -109,13 +109,13 @@ export const CartPage: React.FC = () => {
         {/* Free Shipping Progress Banner */}
         <div className="bg-white p-4 rounded border border-[#FCE762]/40 mb-8 shadow-sm">
           <div className="flex items-center justify-between text-xs font-semibold mb-2">
-            <span className="flex items-center gap-2 text-[#3B0764]">
+            <span className="flex items-center gap-2 text-[#1C1917]">
               <Truck className="w-4 h-4 text-[#FCE762]" />
               {amountNeededForFreeShipping > 0
                 ? `Add ${formatPrice(amountNeededForFreeShipping)} more for Free Express Insured Shipping!`
                 : "✨ Congratulations! You have unlocked Complimentary Express Insured Delivery across India."}
             </span>
-            <span className="text-[#3B0764]">{freeShippingPercentage}%</span>
+            <span className="text-[#1C1917]">{freeShippingPercentage}%</span>
           </div>
           <div className="w-full bg-[#FEF9C3] h-2 rounded-full overflow-hidden">
             <div
@@ -131,7 +131,7 @@ export const CartPage: React.FC = () => {
           {/* Left Column: Items Table */}
           <div className="lg:col-span-8 space-y-4">
             <div className="bg-white rounded border border-[#FCE762]/30 overflow-hidden shadow-sm">
-              <div className="hidden sm:grid grid-cols-12 gap-4 p-4 border-b border-[#FCE762]/20 text-xs font-semibold uppercase tracking-wider text-[#3B0764] bg-[#FEF9C3]/50">
+              <div className="hidden sm:grid grid-cols-12 gap-4 p-4 border-b border-[#FCE762]/20 text-xs font-semibold uppercase tracking-wider text-[#1C1917] bg-[#FEF9C3]/50">
                 <span className="col-span-6">Saree Heirloom</span>
                 <span className="col-span-2 text-center">Price</span>
                 <span className="col-span-2 text-center">Quantity</span>
@@ -156,24 +156,24 @@ export const CartPage: React.FC = () => {
                       </Link>
 
                       <div className="flex-1 space-y-1">
-                        <span className="text-[10px] uppercase font-bold text-[#3B0764] tracking-wider">
+                        <span className="text-[10px] uppercase font-bold text-[#1C1917] tracking-wider">
                           {item.product.category}
                         </span>
                         <Link
                           to={`/product/${item.product.id}`}
-                          className="block font-serif text-base font-bold text-[#3B0764] hover:text-[#3B0764]"
+                          className="block font-serif text-base font-bold text-[#1C1917] hover:text-[#1C1917]"
                         >
                           {item.product.name}
                         </Link>
-                        <p className="text-xs text-[#3B0764]/60">
+                        <p className="text-xs text-[#1C1917]/60">
                           Fabric: {item.product.fabric}
                         </p>
-                        <p className="text-[11px] text-[#3B0764]/50 font-mono">
+                        <p className="text-[11px] text-[#1C1917]/50 font-mono">
                           SKU: {item.product.sku}
                         </p>
                         <button
                           onClick={() => removeFromCart(item.product.id)}
-                          className="text-xs text-[#3B0764] hover:underline flex items-center gap-1 pt-1 font-medium"
+                          className="text-xs text-[#1C1917] hover:underline flex items-center gap-1 pt-1 font-medium"
                         >
                           <Trash2 className="w-3 h-3" />
                           <span>Remove</span>
@@ -182,8 +182,8 @@ export const CartPage: React.FC = () => {
                     </div>
 
                     {/* Unit Price */}
-                    <div className="sm:col-span-2 sm:text-center text-xs font-semibold text-[#3B0764]">
-                      <span className="sm:hidden text-[#3B0764]/60 mr-2">Price:</span>
+                    <div className="sm:col-span-2 sm:text-center text-xs font-semibold text-[#1C1917]">
+                      <span className="sm:hidden text-[#1C1917]/60 mr-2">Price:</span>
                       {formatPrice(item.product.price)}
                     </div>
 
@@ -207,8 +207,8 @@ export const CartPage: React.FC = () => {
                     </div>
 
                     {/* Item Total */}
-                    <div className="sm:col-span-2 sm:text-right font-serif text-base font-bold text-[#3B0764]">
-                      <span className="sm:hidden text-xs text-[#3B0764]/60 mr-2 font-sans">
+                    <div className="sm:col-span-2 sm:text-right font-serif text-base font-bold text-[#1C1917]">
+                      <span className="sm:hidden text-xs text-[#1C1917]/60 mr-2 font-sans">
                         Subtotal:
                       </span>
                       {formatPrice(item.product.price * item.quantity)}
@@ -221,12 +221,12 @@ export const CartPage: React.FC = () => {
               <div className="p-4 bg-[#FEF9C3]/30 border-t border-[#FCE762]/20 flex justify-between items-center text-xs">
                 <button
                   onClick={clearCart}
-                  className="text-[#3B0764] hover:underline flex items-center gap-1 font-semibold"
+                  className="text-[#1C1917] hover:underline flex items-center gap-1 font-semibold"
                 >
                   <Trash2 className="w-3.5 h-3.5" />
                   <span>Clear Entire Bag</span>
                 </button>
-                <span className="text-[#3B0764]/70">
+                <span className="text-[#1C1917]/70">
                   {cart.reduce((s, i) => s + i.quantity, 0)} Sarees in Troussau
                 </span>
               </div>
@@ -239,17 +239,17 @@ export const CartPage: React.FC = () => {
                   type="checkbox"
                   checked={giftWrap}
                   onChange={(e) => setGiftWrap(e.target.checked)}
-                  className="mt-1 rounded text-[#3B0764] focus:ring-[#FCE762]"
+                  className="mt-1 rounded text-[#1C1917] focus:ring-[#FCE762]"
                 />
                 <div className="flex-1">
                   <div className="flex items-center justify-between">
-                    <span className="font-serif text-sm font-bold text-[#3B0764] flex items-center gap-1.5">
+                    <span className="font-serif text-sm font-bold text-[#1C1917] flex items-center gap-1.5">
                       <Gift className="w-4 h-4 text-[#FCE762]" />
                       Royal Velvet Gift Packaging (+₹150)
                     </span>
-                    <span className="font-bold text-xs text-[#3B0764]">₹150</span>
+                    <span className="font-bold text-xs text-[#1C1917]">₹150</span>
                   </div>
-                  <p className="text-xs text-[#3B0764]/70 mt-0.5 leading-relaxed">
+                  <p className="text-xs text-[#1C1917]/70 mt-0.5 leading-relaxed">
                     Includes silk-padded heirloom presentation box, pure golden wax seal, and a handwritten calligraphy message card.
                   </p>
                 </div>
@@ -262,7 +262,7 @@ export const CartPage: React.FC = () => {
                     value={giftMessage}
                     onChange={(e) => setGiftMessage(e.target.value)}
                     placeholder="Enter your personalized gift message for the recipient..."
-                    className="w-full text-xs p-3 bg-[#FFFDF7] border border-[#FCE762]/40 rounded focus:outline-none focus:border-[#6D28D9]"
+                    className="w-full text-xs p-3 bg-[#FFFDF5] border border-[#FCE762]/40 rounded focus:outline-none focus:border-[#CA8A04]"
                   />
                 </div>
               )}
@@ -272,31 +272,31 @@ export const CartPage: React.FC = () => {
           {/* Right Column: Order Summary & Checkout Card */}
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-white p-6 rounded border border-[#FCE762]/40 shadow-lg space-y-5">
-              <h3 className="font-serif text-lg font-bold text-[#3B0764] border-b border-[#FCE762]/20 pb-3 uppercase tracking-wider">
+              <h3 className="font-serif text-lg font-bold text-[#1C1917] border-b border-[#FCE762]/20 pb-3 uppercase tracking-wider">
                 Order Summary
               </h3>
 
               {/* Coupon Code Input */}
               <div>
                 {couponDetails ? (
-                  <div className="flex items-center justify-between bg-[#6D28D9]/10 p-2.5 rounded border border-[#6D28D9]/30 text-xs">
-                    <div className="flex items-center gap-1.5 text-[#3B0764]">
+                  <div className="flex items-center justify-between bg-[#FEF9C3] p-2.5 rounded border border-[#CA8A04]/30 text-xs">
+                    <div className="flex items-center gap-1.5 text-[#1C1917]">
                       <Tag className="w-4 h-4 text-[#FCE762]" />
                       <div>
                         <p className="font-bold">{couponDetails.code}</p>
-                        <p className="text-[10px] text-[#3B0764]/80">{couponDetails.description}</p>
+                        <p className="text-[10px] text-[#1C1917]/80">{couponDetails.description}</p>
                       </div>
                     </div>
                     <button
                       onClick={removeCoupon}
-                      className="text-xs text-[#3B0764] hover:underline font-semibold"
+                      className="text-xs text-[#1C1917] hover:underline font-semibold"
                     >
                       Remove
                     </button>
                   </div>
                 ) : (
                   <form onSubmit={handleCouponSubmit} className="space-y-1.5">
-                    <label className="text-xs font-semibold text-[#3B0764] uppercase tracking-wider">
+                    <label className="text-xs font-semibold text-[#1C1917] uppercase tracking-wider">
                       Privilege Coupon Code:
                     </label>
                     <div className="flex gap-2">
@@ -305,11 +305,11 @@ export const CartPage: React.FC = () => {
                         placeholder="e.g. HERITAGE10"
                         value={couponInput}
                         onChange={(e) => setCouponInput(e.target.value)}
-                        className="flex-1 uppercase text-xs p-2 bg-[#FFFDF7] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#6D28D9]"
+                        className="flex-1 uppercase text-xs p-2 bg-[#FFFDF5] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#CA8A04]"
                       />
                       <button
                         type="submit"
-                        className="bg-[#6D28D9] hover:bg-[#6D28D9] text-white text-xs px-3.5 py-2 rounded font-semibold transition-colors"
+                        className="bg-[#CA8A04] hover:bg-[#CA8A04] text-white text-xs px-3.5 py-2 rounded font-semibold transition-colors"
                       >
                         Apply
                       </button>
@@ -319,14 +319,14 @@ export const CartPage: React.FC = () => {
               </div>
 
               {/* Breakdown */}
-              <div className="space-y-2.5 text-xs text-[#3B0764]/80 border-t border-b border-[#FCE762]/20 py-4">
+              <div className="space-y-2.5 text-xs text-[#1C1917]/80 border-t border-b border-[#FCE762]/20 py-4">
                 <div className="flex justify-between">
                   <span>Bag Subtotal</span>
                   <span className="font-semibold">{formatPrice(subtotal)}</span>
                 </div>
 
                 {discount > 0 && (
-                  <div className="flex justify-between text-[#3B0764] font-semibold">
+                  <div className="flex justify-between text-[#1C1917] font-semibold">
                     <span>Privilege Discount</span>
                     <span>-{formatPrice(discount)}</span>
                   </div>
@@ -352,7 +352,7 @@ export const CartPage: React.FC = () => {
               </div>
 
               {/* Grand Total */}
-              <div className="flex justify-between items-baseline text-[#3B0764]">
+              <div className="flex justify-between items-baseline text-[#1C1917]">
                 <span className="font-serif text-lg font-bold">Estimated Grand Total</span>
                 <span className="font-serif text-2xl font-bold">{formatPrice(total)}</span>
               </div>
@@ -360,14 +360,14 @@ export const CartPage: React.FC = () => {
               {/* Checkout Button */}
               <button
                 onClick={() => navigate("/checkout")}
-                className="w-full bg-[#6D28D9] hover:bg-[#7C3AED] text-[#FFFDF7] py-4 rounded font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 border border-[#FCE762] shadow-xl hover:shadow-2xl transition-all"
+                className="w-full bg-[#CA8A04] hover:bg-[#B45309] text-[#FFFDF5] py-4 rounded font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 border border-[#FCE762] shadow-xl hover:shadow-2xl transition-all"
               >
                 <span>Proceed to Demonstration Checkout</span>
                 <ArrowRight className="w-4 h-4 text-[#FCE762]" />
               </button>
 
               {/* Trust badges */}
-              <div className="pt-2 space-y-2 text-[11px] text-[#3B0764]/70 border-t border-[#FCE762]/20">
+              <div className="pt-2 space-y-2 text-[11px] text-[#1C1917]/70 border-t border-[#FCE762]/20">
                 <p className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-[#FCE762] flex-shrink-0" />
                   <span>100% Pure Silk Mark Certified Heirlooms</span>

@@ -11,16 +11,16 @@ export const ShopByOccasion: React.FC = () => {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div className="space-y-2">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9] flex items-center gap-1.5">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#CA8A04] flex items-center gap-1.5">
               <span className="text-[#FFB17A]">✦</span>
               <span>Curated for Your Milestones</span>
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#3B0764]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1C1917]">
               Shop by Occasion
             </h2>
             <div className="w-12 h-0.5 bg-[#FFB17A]" />
           </div>
-          <p className="text-sm text-[#3B0764]/70 max-w-md mt-4 md:mt-0 font-light">
+          <p className="text-sm text-[#1C1917]/70 max-w-md mt-4 md:mt-0 font-light">
             Whether for sacred bridal vows or daily poise, find weaves crafted with the exact gravity your moment deserves.
           </p>
         </div>
@@ -31,7 +31,7 @@ export const ShopByOccasion: React.FC = () => {
             <Link
               key={occ.id}
               to={`/occasion/${occ.slug}`}
-              className={`group relative rounded-sm overflow-hidden bg-[#FFFDF7] border border-[#FCE762]/30 hover:border-[#6D28D9] shadow-md hover:shadow-xl transition-all duration-300 flex flex-col ${
+              className={`group relative rounded-sm overflow-hidden bg-[#FFFDF5] border border-[#FCE762]/30 hover:border-[#CA8A04] shadow-md hover:shadow-xl transition-all duration-300 flex flex-col ${
                 idx === 0 || idx === 1 ? "lg:col-span-1 min-h-[380px]" : "min-h-[380px]"
               }`}
             >
@@ -41,11 +41,11 @@ export const ShopByOccasion: React.FC = () => {
                 className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-108 absolute inset-0"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#201355] via-[#201355]/40 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1C1917] via-[#292524]/40 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
 
               {/* Occasion Badge */}
               <div className="absolute top-3 left-3 z-10">
-                <span className="bg-[#6D28D9] text-[#FFFDF7] text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border border-[#FCE762]/40">
+                <span className="bg-[#CA8A04] text-[#FFFDF5] text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border border-[#FCE762]/40">
                   {occ.badgeText}
                 </span>
               </div>

@@ -7,7 +7,7 @@ export const COLLECTIONS_DATA: CuratedCollection[] = [
     subtitle: "Heritage Kanjivaram Collection '26",
     description: "Inspired by the sacred temple architecture of Thanjavur and Kanchipuram, handwoven on traditional Korvai pit looms with certified 3-ply pure mulberry silk and authentic silver zari dipped in 24k gold.",
     bannerImage: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=85",
-    accentColor: "#201355",
+    accentColor: "#1C1917",
     productIds: ["saree-01", "saree-02", "saree-05", "saree-11"],
     tag: "Exclusive Royal Archive"
   },

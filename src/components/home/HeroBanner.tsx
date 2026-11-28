@@ -67,7 +67,7 @@ export const HeroBanner: React.FC = () => {
   const slide = HERO_SLIDES[currentSlide];
 
   return (
-    <div className="relative bg-[#6D28D9] text-[#FFFDF7] overflow-hidden min-h-[580px] lg:min-h-[720px] flex items-center">
+    <div className="relative bg-[#CA8A04] text-[#FFFDF5] overflow-hidden min-h-[580px] lg:min-h-[720px] flex items-center">
       {/* Background Image with Dark Vignette Gradient */}
       <div className="absolute inset-0 z-0">
         <img
@@ -76,8 +76,8 @@ export const HeroBanner: React.FC = () => {
           className="w-full h-full object-cover object-center transition-all duration-1000 ease-out transform scale-100 filter brightness-[0.78]"
         />
         {/* Luxury Vignette & Maroon Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#201355]/95 via-[#201355]/60 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#2E1065] via-black/40 to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1C1917]/95 via-[#292524]/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#1C1917] via-black/40 to-black/20" />
       </div>
 
       {/* Content Container */}
@@ -85,8 +85,8 @@ export const HeroBanner: React.FC = () => {
         <div className="max-w-2xl space-y-6 animate-slide-up">
           
           {/* Accent Pill */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#FCE762] text-[#3B0764] rounded text-[11px] font-black tracking-widest uppercase shadow-xl">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#6D28D9]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#FCE762] text-[#1C1917] rounded text-[11px] font-black tracking-widest uppercase shadow-xl">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#CA8A04]" />
             <span>{slide.accentBadge}</span>
           </div>
 
@@ -98,12 +98,12 @@ export const HeroBanner: React.FC = () => {
           </p>
 
           {/* Heading */}
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#FFFDF7] leading-[1.1]">
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#FFFDF5] leading-[1.1]">
             {slide.title}
           </h1>
 
           {/* Subtitle */}
-          <p className="text-sm sm:text-base text-[#FFFDF7]/90 leading-relaxed max-w-xl font-light">
+          <p className="text-sm sm:text-base text-[#FFFDF5]/90 leading-relaxed max-w-xl font-light">
             {slide.subtitle}
           </p>
 
@@ -111,32 +111,32 @@ export const HeroBanner: React.FC = () => {
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
             <Link
               to={slide.primaryCtaLink}
-              className="inline-flex items-center justify-center gap-2 bg-[#FCE762] hover:bg-[#FACC15] text-[#3B0764] px-8 py-4 rounded font-bold text-xs uppercase tracking-widest border-2 border-[#EAB308] shadow-2xl hover:scale-105 transition-all duration-300 group"
+              className="inline-flex items-center justify-center gap-2 bg-[#FCE762] hover:bg-[#FACC15] text-[#1C1917] px-8 py-4 rounded font-bold text-xs uppercase tracking-widest border-2 border-[#EAB308] shadow-2xl hover:scale-105 transition-all duration-300 group"
             >
               <span>{slide.primaryCtaText}</span>
-              <ArrowRight className="w-4 h-4 text-[#3B0764] group-hover:translate-x-1.5 transition-transform" />
+              <ArrowRight className="w-4 h-4 text-[#1C1917] group-hover:translate-x-1.5 transition-transform" />
             </Link>
 
             <Link
               to={slide.secondaryCtaLink}
-              className="inline-flex items-center justify-center gap-2 bg-[#6D28D9]/80 hover:bg-[#6D28D9] text-[#FFFDF7] backdrop-blur-md px-6 py-3.5 rounded font-bold text-xs uppercase tracking-widest border-2 border-[#FCE762] hover:scale-105 transition-all duration-300"
+              className="inline-flex items-center justify-center gap-2 bg-[#CA8A04]/80 hover:bg-[#CA8A04] text-[#FFFDF5] backdrop-blur-md px-6 py-3.5 rounded font-bold text-xs uppercase tracking-widest border-2 border-[#FCE762] hover:scale-105 transition-all duration-300"
             >
               <span>{slide.secondaryCtaText}</span>
             </Link>
           </div>
 
           {/* Silk Mark Assurance note */}
-          <div className="pt-4 flex items-center gap-6 text-xs text-[#FFFDF7]/75 border-t border-[#FFFDED]/15">
+          <div className="pt-4 flex items-center gap-6 text-xs text-[#FFFDF5]/75 border-t border-[#FFFDED]/15">
             <div>
               <p className="font-serif text-[#FCE762] font-bold text-sm">100%</p>
               <p className="text-[10px] uppercase tracking-wider">Certified Silk</p>
             </div>
-            <div className="h-6 w-px bg-[#FFFDF7]/20" />
+            <div className="h-6 w-px bg-[#FFFDF5]/20" />
             <div>
               <p className="font-serif text-[#FCE762] font-bold text-sm">24K</p>
               <p className="text-[10px] uppercase tracking-wider">Gold Dipped Zari</p>
             </div>
-            <div className="h-6 w-px bg-[#FFFDF7]/20" />
+            <div className="h-6 w-px bg-[#FFFDF5]/20" />
             <div>
               <p className="font-serif text-[#FCE762] font-bold text-sm">Pan-India</p>
               <p className="text-[10px] uppercase tracking-wider">Free Shipping</p>
@@ -150,7 +150,7 @@ export const HeroBanner: React.FC = () => {
         onClick={() =>
           setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
         }
-        className="absolute left-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/40 hover:bg-[#6D28D9] text-[#FFFDF7] border border-[#FCE762]/40 backdrop-blur-sm transition-all focus:outline-none"
+        className="absolute left-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/40 hover:bg-[#CA8A04] text-[#FFFDF5] border border-[#FCE762]/40 backdrop-blur-sm transition-all focus:outline-none"
         aria-label="Previous Slide"
       >
         <ChevronLeft className="w-5 h-5 text-[#FCE762]" />
@@ -158,7 +158,7 @@ export const HeroBanner: React.FC = () => {
 
       <button
         onClick={() => setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length)}
-        className="absolute right-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/40 hover:bg-[#6D28D9] text-[#FFFDF7] border border-[#FCE762]/40 backdrop-blur-sm transition-all focus:outline-none"
+        className="absolute right-4 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/40 hover:bg-[#CA8A04] text-[#FFFDF5] border border-[#FCE762]/40 backdrop-blur-sm transition-all focus:outline-none"
         aria-label="Next Slide"
       >
         <ChevronRight className="w-5 h-5 text-[#FCE762]" />
@@ -173,7 +173,7 @@ export const HeroBanner: React.FC = () => {
             className={`transition-all duration-300 rounded-full ${
               currentSlide === idx
                 ? "w-8 h-2 bg-[#FCE762]"
-                : "w-2 h-2 bg-[#FFFDF7]/40 hover:bg-[#FFFDF7]/80"
+                : "w-2 h-2 bg-[#FFFDF5]/40 hover:bg-[#FFFDF5]/80"
             }`}
             aria-label={`Go to slide ${idx + 1}`}
           />

@@ -62,14 +62,14 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
           <div className="flex items-center lg:hidden">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#6D28D9] hover:text-[#EAB308] focus:outline-none transition-colors"
+              className="p-2 text-[#CA8A04] hover:text-[#EAB308] focus:outline-none transition-colors"
               aria-label="Open Navigation Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
             <button
               onClick={onOpenSearch}
-              className="p-2 ml-1 text-[#6D28D9] hover:text-[#EAB308] focus:outline-none transition-colors"
+              className="p-2 ml-1 text-[#CA8A04] hover:text-[#EAB308] focus:outline-none transition-colors"
               aria-label="Search"
             >
               <Search className="w-5 h-5" />
@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             <Link to="/" className="inline-flex flex-col items-center lg:items-start group">
               <div className="flex items-center gap-2">
                 <span className="text-[#EAB308] text-xl font-serif">✦</span>
-                <span className="font-display text-2xl sm:text-3xl font-bold tracking-widest text-[#6D28D9] group-hover:text-[#7C3AED] transition-colors">
+                <span className="font-display text-2xl sm:text-3xl font-bold tracking-widest text-[#1C1917] group-hover:text-[#CA8A04] transition-colors">
                   {BRAND_CONFIG.name}
                 </span>
                 <span className="text-[#EAB308] text-xl font-serif">✦</span>
@@ -96,10 +96,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
           <nav className="hidden lg:flex items-center space-x-7">
             <Link
               to="/"
-              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#6D28D9] relative py-1 ${
+              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#CA8A04] relative py-1 ${
                 location.pathname === "/"
-                  ? "text-[#3B0764] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
-                  : "text-[#3B0764]/85"
+                  ? "text-[#1C1917] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
+                  : "text-[#1C1917]/85"
               }`}
             >
               Home
@@ -107,10 +107,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
 
             <Link
               to="/shop"
-              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#6D28D9] relative py-1 ${
+              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#CA8A04] relative py-1 ${
                 location.pathname === "/shop"
-                  ? "text-[#3B0764] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
-                  : "text-[#3B0764]/85"
+                  ? "text-[#1C1917] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
+                  : "text-[#1C1917]/85"
               }`}
             >
               All Sarees
@@ -123,7 +123,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
               onMouseLeave={() => setCategoryDropdownOpen(false)}
             >
               <button
-                className="flex items-center gap-1 text-sm font-medium tracking-wider uppercase text-[#3B0764]/85 group-hover:text-[#6D28D9] transition-colors"
+                className="flex items-center gap-1 text-sm font-medium tracking-wider uppercase text-[#1C1917]/85 group-hover:text-[#CA8A04] transition-colors"
               >
                 <span>Categories</span>
                 <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 text-[#FCE762]" />
@@ -131,9 +131,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
 
               {/* Dropdown Panel */}
               {categoryDropdownOpen && (
-                <div className="absolute top-full left-1/2 -translate-x-1/2 w-[720px] bg-[#FFFDF7] shadow-2xl rounded-sm border border-[#FCE762]/30 p-6 grid grid-cols-2 gap-4 animate-fade-in z-50">
+                <div className="absolute top-full left-1/2 -translate-x-1/2 w-[720px] bg-[#FFFDF5] shadow-2xl rounded-sm border border-[#FCE762]/30 p-6 grid grid-cols-2 gap-4 animate-fade-in z-50">
                   <div className="col-span-2 pb-2 mb-2 border-b border-[#FCE762]/20 flex justify-between items-center">
-                    <span className="font-serif text-base italic text-[#3B0764] font-semibold">
+                    <span className="font-serif text-base italic text-[#1C1917] font-semibold">
                       Explore Handwoven Saree Weaves
                     </span>
                     <Link
@@ -155,10 +155,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
                         className="w-12 h-12 object-cover rounded border border-[#FCE762]/30"
                       />
                       <div>
-                        <p className="text-sm font-medium text-[#3B0764] group-hover/cat:text-[#3B0764] transition-colors">
+                        <p className="text-sm font-medium text-[#1C1917] group-hover/cat:text-[#1C1917] transition-colors">
                           {cat.name}
                         </p>
-                        <p className="text-xs text-[#3B0764]/70 line-clamp-1">
+                        <p className="text-xs text-[#1C1917]/70 line-clamp-1">
                           {cat.subtitle}
                         </p>
                       </div>
@@ -175,19 +175,19 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
               onMouseLeave={() => setOccasionDropdownOpen(false)}
             >
               <button
-                className="flex items-center gap-1 text-sm font-medium tracking-wider uppercase text-[#3B0764] group-hover:text-[#3B0764] transition-colors"
+                className="flex items-center gap-1 text-sm font-medium tracking-wider uppercase text-[#1C1917] group-hover:text-[#1C1917] transition-colors"
               >
                 <span>Occasion</span>
                 <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 text-[#FCE762]" />
               </button>
 
               {occasionDropdownOpen && (
-                <div className="absolute top-full left-1/2 -translate-x-1/2 w-64 bg-[#FFFDF7] shadow-xl rounded-sm border border-[#FCE762]/30 py-3 animate-fade-in z-50">
+                <div className="absolute top-full left-1/2 -translate-x-1/2 w-64 bg-[#FFFDF5] shadow-xl rounded-sm border border-[#FCE762]/30 py-3 animate-fade-in z-50">
                   {OCCASIONS_DATA.map((occ) => (
                     <Link
                       key={occ.id}
                       to={`/occasion/${occ.slug}`}
-                      className="flex items-center justify-between px-4 py-2 hover:bg-[#FEF9C3] text-sm text-[#3B0764] hover:text-[#3B0764] transition-colors"
+                      className="flex items-center justify-between px-4 py-2 hover:bg-[#FEF9C3] text-sm text-[#1C1917] hover:text-[#1C1917] transition-colors"
                     >
                       <span>{occ.name}</span>
                       <span className="text-[10px] text-[#FCE762] uppercase font-sans tracking-wide">
@@ -201,10 +201,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
 
             <Link
               to="/about"
-              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#3B0764] relative py-1 ${
+              className={`text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#1C1917] relative py-1 ${
                 location.pathname === "/about"
-                  ? "text-[#3B0764] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
-                  : "text-[#3B0764]"
+                  ? "text-[#1C1917] font-semibold after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#FCE762]"
+                  : "text-[#1C1917]"
               }`}
             >
               Our Story
@@ -212,7 +212,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
 
             <Link
               to="/silk-care"
-              className="text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#3B0764] text-[#3B0764]"
+              className="text-sm font-medium tracking-wider uppercase transition-colors hover:text-[#1C1917] text-[#1C1917]"
             >
               Silk Care
             </Link>
@@ -223,7 +223,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             {/* Search Trigger */}
             <button
               onClick={onOpenSearch}
-              className="hidden lg:flex items-center gap-2 text-sm text-[#3B0764] hover:text-[#3B0764] p-1.5 transition-colors group"
+              className="hidden lg:flex items-center gap-2 text-sm text-[#1C1917] hover:text-[#1C1917] p-1.5 transition-colors group"
               title="Search Sarees"
               aria-label="Search Sarees"
             >
@@ -233,13 +233,13 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             {/* Wishlist Link */}
             <Link
               to="/wishlist"
-              className="relative p-1.5 text-[#3B0764] hover:text-[#6D28D9] transition-colors"
+              className="relative p-1.5 text-[#1C1917] hover:text-[#CA8A04] transition-colors"
               title="My Wishlist"
               aria-label={`Wishlist (${wishlistCount})`}
             >
               <Heart className="w-5 h-5" />
               {wishlistCount > 0 && (
-                <span className="absolute -top-1 -right-1 bg-[#7C3AED] text-[#FFFDF7] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#FFFDED]">
+                <span className="absolute -top-1 -right-1 bg-[#CA8A04] text-[#FFFDF5] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#FFFDED]">
                   {wishlistCount}
                 </span>
               )}
@@ -248,13 +248,13 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             {/* Shopping Bag Trigger */}
             <button
               onClick={() => setIsCartOpen(true)}
-              className="relative p-1.5 text-[#3B0764] hover:text-[#6D28D9] transition-colors group"
+              className="relative p-1.5 text-[#1C1917] hover:text-[#CA8A04] transition-colors group"
               title="Shopping Bag"
               aria-label={`Cart (${totalItemsCount})`}
             >
               <ShoppingBag className="w-5 h-5 group-hover:scale-105 transition-transform" />
               {totalItemsCount > 0 && (
-                <span className="absolute -top-1 -right-1 bg-[#FFB17A] text-[#3B0764] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#FFFDED] animate-pulse-subtle">
+                <span className="absolute -top-1 -right-1 bg-[#FFB17A] text-[#1C1917] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#FFFDED] animate-pulse-subtle">
                   {totalItemsCount}
                 </span>
               )}
@@ -263,7 +263,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             {/* Admin Portal Quick Access */}
             <Link
               to="/admin"
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded bg-[#6D28D9]/10 text-[#3B0764] border border-[#6D28D9]/20 hover:bg-[#6D28D9] hover:text-[#FFFDF7] transition-colors"
+              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded bg-[#FEF9C3] text-[#1C1917] border border-[#CA8A04]/20 hover:bg-[#CA8A04] hover:text-[#FFFDF5] transition-colors"
               title="Admin Prototype Preview"
             >
               <Shield className="w-3.5 h-3.5 text-[#FCE762]" />
@@ -283,10 +283,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
           />
 
           {/* Drawer Menu */}
-          <div className="relative w-4/5 max-w-sm bg-[#FFFDF7] h-full shadow-2xl flex flex-col z-10 overflow-y-auto">
+          <div className="relative w-4/5 max-w-sm bg-[#FFFDF5] h-full shadow-2xl flex flex-col z-10 overflow-y-auto">
             <div className="p-4 border-b border-[#FCE762]/20 flex items-center justify-between">
               <div>
-                <span className="font-display font-bold text-lg text-[#3B0764] tracking-wider">
+                <span className="font-display font-bold text-lg text-[#1C1917] tracking-wider">
                   {BRAND_CONFIG.name}
                 </span>
                 <p className="text-[10px] text-[#FCE762] tracking-widest uppercase">
@@ -295,7 +295,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
               </div>
               <button
                 onClick={() => setMobileMenuOpen(false)}
-                className="p-1.5 text-[#3B0764] hover:bg-[#FEF9C3] rounded"
+                className="p-1.5 text-[#1C1917] hover:bg-[#FEF9C3] rounded"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -305,13 +305,13 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             <div className="p-4 flex-1 space-y-4">
               <Link
                 to="/"
-                className="block text-base font-medium text-[#3B0764] hover:text-[#3B0764] py-1 border-b border-[#FCE762]/10"
+                className="block text-base font-medium text-[#1C1917] hover:text-[#1C1917] py-1 border-b border-[#FCE762]/10"
               >
                 Home
               </Link>
               <Link
                 to="/shop"
-                className="block text-base font-medium text-[#3B0764] hover:text-[#3B0764] py-1 border-b border-[#FCE762]/10"
+                className="block text-base font-medium text-[#1C1917] hover:text-[#1C1917] py-1 border-b border-[#FCE762]/10"
               >
                 All Sarees Catalogue
               </Link>
@@ -326,7 +326,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
                     <Link
                       key={cat.id}
                       to={`/category/${cat.slug}`}
-                      className="block text-sm text-[#3B0764] hover:text-[#3B0764] py-1"
+                      className="block text-sm text-[#1C1917] hover:text-[#1C1917] py-1"
                     >
                       {cat.name}
                     </Link>
@@ -344,7 +344,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
                     <Link
                       key={occ.id}
                       to={`/occasion/${occ.slug}`}
-                      className="block text-sm text-[#3B0764] hover:text-[#3B0764] py-1"
+                      className="block text-sm text-[#1C1917] hover:text-[#1C1917] py-1"
                     >
                       {occ.name}
                     </Link>
@@ -355,31 +355,31 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
               <div className="pt-2 border-t border-[#FCE762]/20 space-y-2">
                 <Link
                   to="/about"
-                  className="block text-sm text-[#3B0764] hover:text-[#3B0764]"
+                  className="block text-sm text-[#1C1917] hover:text-[#1C1917]"
                 >
                   Heritage & Brand Story
                 </Link>
                 <Link
                   to="/silk-care"
-                  className="block text-sm text-[#3B0764] hover:text-[#3B0764]"
+                  className="block text-sm text-[#1C1917] hover:text-[#1C1917]"
                 >
                   Silk Care Guide
                 </Link>
                 <Link
                   to="/track-order"
-                  className="block text-sm text-[#3B0764] hover:text-[#3B0764]"
+                  className="block text-sm text-[#1C1917] hover:text-[#1C1917]"
                 >
                   Track Your Order
                 </Link>
                 <Link
                   to="/contact"
-                  className="block text-sm text-[#3B0764] hover:text-[#3B0764]"
+                  className="block text-sm text-[#1C1917] hover:text-[#1C1917]"
                 >
                   Boutique Concierge & Locations
                 </Link>
                 <Link
                   to="/admin"
-                  className="block text-sm font-semibold text-[#3B0764] pt-2"
+                  className="block text-sm font-semibold text-[#1C1917] pt-2"
                 >
                   Admin Prototype Dashboard &rarr;
                 </Link>
@@ -387,13 +387,13 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             </div>
 
             {/* Mobile Footer Contact Note */}
-            <div className="p-4 bg-[#FEF9C3] border-t border-[#FCE762]/20 text-xs text-[#3B0764]/80 space-y-1">
-              <p className="font-medium text-[#3B0764]">Atelier Concierge:</p>
+            <div className="p-4 bg-[#FEF9C3] border-t border-[#FCE762]/20 text-xs text-[#1C1917]/80 space-y-1">
+              <p className="font-medium text-[#1C1917]">Atelier Concierge:</p>
               <p className="flex items-center gap-1.5">
                 <PhoneCall className="w-3.5 h-3.5 text-[#FCE762]" />
                 {BRAND_CONFIG.contact.phone}
               </p>
-              <p className="text-[11px] text-[#3B0764]/60 pt-1">
+              <p className="text-[11px] text-[#1C1917]/60 pt-1">
                 Silk Mark ID: {BRAND_CONFIG.silkMarkId}
               </p>
             </div>

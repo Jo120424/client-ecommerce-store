@@ -67,17 +67,17 @@ export const TrackOrderPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#FFFDF7] min-h-screen pb-24 text-[#3B0764]">
+    <div className="bg-[#FFFDF5] min-h-screen pb-24 text-[#1C1917]">
       {/* Page Header */}
       <div className="bg-[#FEF9C3] border-b border-[#FCE762]/30 py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9]">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#CA8A04]">
             <span className="text-[#FFB17A]">✦</span> Logistics & Traceability <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3B0764]">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1C1917]">
             Track Your Handloom Dispatch
           </h1>
-          <p className="text-sm text-[#3B0764]/75 max-w-xl mx-auto font-light leading-relaxed">
+          <p className="text-sm text-[#1C1917]/75 max-w-xl mx-auto font-light leading-relaxed">
             Enter your order reference number or mobile number to review live inspection and express courier transit milestones.
           </p>
         </div>
@@ -95,20 +95,20 @@ export const TrackOrderPage: React.FC = () => {
                 value={orderQuery}
                 onChange={(e) => setOrderQuery(e.target.value)}
                 placeholder="Enter Order # (e.g. VH-2026-8901)..."
-                className="w-full pl-10 pr-4 py-3 bg-[#FFFDF7] border border-[#FCE762]/50 rounded text-xs focus:outline-none focus:border-[#6D28D9] uppercase font-mono"
+                className="w-full pl-10 pr-4 py-3 bg-[#FFFDF5] border border-[#FCE762]/50 rounded text-xs focus:outline-none focus:border-[#CA8A04] uppercase font-mono"
               />
             </div>
             <button
               type="submit"
-              className="bg-[#6D28D9] hover:bg-[#7C3AED] text-white px-6 py-3 rounded text-xs font-bold uppercase tracking-wider transition-colors shadow"
+              className="bg-[#CA8A04] hover:bg-[#B45309] text-white px-6 py-3 rounded text-xs font-bold uppercase tracking-wider transition-colors shadow"
             >
               Track Order
             </button>
           </form>
 
           {/* Quick test pills */}
-          <div className="flex items-center gap-2 flex-wrap text-xs text-[#3B0764]/70 pt-1">
-            <span className="font-semibold text-[#3B0764]">Demo Test Orders:</span>
+          <div className="flex items-center gap-2 flex-wrap text-xs text-[#1C1917]/70 pt-1">
+            <span className="font-semibold text-[#1C1917]">Demo Test Orders:</span>
             {["VH-2026-8901", "VH-2026-8902", "VH-2026-8903"].map((code) => (
               <button
                 key={code}
@@ -117,7 +117,7 @@ export const TrackOrderPage: React.FC = () => {
                   const match = SAMPLE_ORDERS_DATA.find((o) => o.orderNumber === code);
                   if (match) setFoundOrder(match);
                 }}
-                className="px-2 py-0.5 bg-[#FFFDF7] border border-[#FCE762]/40 rounded hover:border-[#6D28D9] hover:text-[#3B0764] font-mono text-[11px]"
+                className="px-2 py-0.5 bg-[#FFFDF5] border border-[#FCE762]/40 rounded hover:border-[#CA8A04] hover:text-[#1C1917] font-mono text-[11px]"
               >
                 {code}
               </button>
@@ -134,27 +134,27 @@ export const TrackOrderPage: React.FC = () => {
                 <span className="text-[10px] uppercase font-bold text-[#FCE762] tracking-wider">
                   Order Details
                 </span>
-                <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#3B0764]">
+                <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#1C1917]">
                   {foundOrder.orderNumber}
                 </h3>
-                <p className="text-xs text-[#3B0764]/70 mt-0.5">
+                <p className="text-xs text-[#1C1917]/70 mt-0.5">
                   Placed on {foundOrder.date} · {foundOrder.items.length} Saree(s)
                 </p>
               </div>
 
               <div className="sm:text-right">
-                <span className="inline-block px-3 py-1 bg-[#6D28D9]/10 text-[#3B0764] border border-[#6D28D9]/30 rounded font-semibold text-xs">
+                <span className="inline-block px-3 py-1 bg-[#FEF9C3] text-[#1C1917] border border-[#CA8A04]/30 rounded font-semibold text-xs">
                   {foundOrder.status}
                 </span>
-                <p className="text-[11px] text-[#3B0764]/60 mt-1">
-                  Tracking: <strong className="font-mono text-[#3B0764]">{foundOrder.trackingNumber}</strong>
+                <p className="text-[11px] text-[#1C1917]/60 mt-1">
+                  Tracking: <strong className="font-mono text-[#1C1917]">{foundOrder.trackingNumber}</strong>
                 </p>
               </div>
             </div>
 
             {/* Stepper Timeline */}
             <div className="space-y-4">
-              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#1C1917] uppercase tracking-wider">
                 Live Fulfillment Progress
               </h4>
 
@@ -174,7 +174,7 @@ export const TrackOrderPage: React.FC = () => {
                         state === "completed"
                           ? "bg-emerald-50 border-emerald-300 text-emerald-900"
                           : state === "current"
-                          ? "bg-[#6D28D9] text-white border-[#FCE762] shadow-md animate-pulse-subtle"
+                          ? "bg-[#CA8A04] text-white border-[#FCE762] shadow-md animate-pulse-subtle"
                           : "bg-gray-50 border-gray-200 text-gray-400 opacity-60"
                       }`}
                     >
@@ -191,7 +191,7 @@ export const TrackOrderPage: React.FC = () => {
 
             {/* Items in this order */}
             <div className="space-y-3 pt-2">
-              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#1C1917] uppercase tracking-wider">
                 Sarees in Shipment
               </h4>
               <div className="divide-y divide-[#FCE762]/15">
@@ -204,11 +204,11 @@ export const TrackOrderPage: React.FC = () => {
                         className="w-12 h-14 object-cover rounded bg-[#FEF9C3] border border-[#FCE762]/30"
                       />
                       <div>
-                        <p className="font-serif text-sm font-bold text-[#3B0764]">{item.productName}</p>
-                        <p className="text-[10px] text-[#3B0764]/60 font-mono">SKU: {item.sku} · Qty: {item.quantity}</p>
+                        <p className="font-serif text-sm font-bold text-[#1C1917]">{item.productName}</p>
+                        <p className="text-[10px] text-[#1C1917]/60 font-mono">SKU: {item.sku} · Qty: {item.quantity}</p>
                       </div>
                     </div>
-                    <span className="font-serif text-sm font-bold text-[#3B0764]">
+                    <span className="font-serif text-sm font-bold text-[#1C1917]">
                       {formatPrice(item.price * item.quantity)}
                     </span>
                   </div>
@@ -217,21 +217,21 @@ export const TrackOrderPage: React.FC = () => {
             </div>
 
             {/* Destination summary */}
-            <div className="p-4 bg-[#FFFDF7] rounded border border-[#FCE762]/20 text-xs flex flex-col sm:flex-row justify-between gap-4">
+            <div className="p-4 bg-[#FFFDF5] rounded border border-[#FCE762]/20 text-xs flex flex-col sm:flex-row justify-between gap-4">
               <div>
-                <p className="font-bold text-[#3B0764] flex items-center gap-1.5">
+                <p className="font-bold text-[#1C1917] flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5 text-[#FCE762]" />
                   <span>Delivery Address:</span>
                 </p>
-                <p className="text-[#3B0764]/80 mt-1">
+                <p className="text-[#1C1917]/80 mt-1">
                   {foundOrder.customerName}<br />
                   {foundOrder.shippingAddress.street}, {foundOrder.shippingAddress.city}, {foundOrder.shippingAddress.state} - {foundOrder.shippingAddress.pincode}
                 </p>
               </div>
 
               <div className="sm:text-right">
-                <p className="font-bold text-[#3B0764]">Courier Partner:</p>
-                <p className="text-[#3B0764]/80 mt-1">{foundOrder.courierName}</p>
+                <p className="font-bold text-[#1C1917]">Courier Partner:</p>
+                <p className="text-[#1C1917]/80 mt-1">{foundOrder.courierName}</p>
                 <p className="text-[#FCE762] font-semibold mt-1">
                   Est. Delivery: {foundOrder.estimatedDelivery}
                 </p>
@@ -240,11 +240,11 @@ export const TrackOrderPage: React.FC = () => {
           </div>
         ) : (
           <div className="bg-white p-12 text-center rounded border border-[#FCE762]/30 space-y-2">
-            <AlertCircle className="w-8 h-8 text-[#3B0764] mx-auto" />
-            <h3 className="font-serif text-lg font-bold text-[#3B0764]">
+            <AlertCircle className="w-8 h-8 text-[#1C1917] mx-auto" />
+            <h3 className="font-serif text-lg font-bold text-[#1C1917]">
               No Dispatch Record Found
             </h3>
-            <p className="text-xs text-[#3B0764]/70 max-w-sm mx-auto">
+            <p className="text-xs text-[#1C1917]/70 max-w-sm mx-auto">
               Please verify your order number format (e.g. VH-2026-8901) or test with one of the demo buttons above.
             </p>
           </div>
