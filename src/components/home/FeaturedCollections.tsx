@@ -5,7 +5,7 @@ import { ArrowRight, Sparkles, Award } from "lucide-react";
 
 export const FeaturedCollections: React.FC = () => {
   return (
-    <section className="py-20 bg-[#201355] text-[#FFFDED] border-b border-[#FCE762]/30">
+    <section className="py-20 bg-[#6D28D9] text-[#FFFDF7] border-b border-[#FCE762]/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -15,11 +15,11 @@ export const FeaturedCollections: React.FC = () => {
             <span>Archival Masterpieces</span>
             <span>✦</span>
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#FFFDED]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#FFFDF7]">
             Featured Collections
           </h2>
           <div className="w-16 h-0.5 bg-[#FCE762] mx-auto" />
-          <p className="text-sm text-[#FFFDED]/75 leading-relaxed font-light">
+          <p className="text-sm text-[#FFFDF7]/75 leading-relaxed font-light">
             Carefully curated themes that transcend seasons, celebrating centuries-old temple architecture, courtly Mughal aesthetics, and whispered silk textures.
           </p>
         </div>
@@ -29,7 +29,7 @@ export const FeaturedCollections: React.FC = () => {
           {COLLECTIONS_DATA.map((col, idx) => (
             <div
               key={col.id}
-              className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-[#201355] rounded-sm border border-[#FCE762]/30 overflow-hidden shadow-2xl p-6 sm:p-8 ${
+              className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-[#6D28D9] rounded-sm border border-[#FCE762]/30 overflow-hidden shadow-2xl p-6 sm:p-8 ${
                 idx % 2 === 1 ? "lg:flex-row-reverse" : ""
               }`}
             >
@@ -46,7 +46,7 @@ export const FeaturedCollections: React.FC = () => {
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                <span className="absolute top-3 left-3 bg-[#201355] text-[#FFFDED] text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded border border-[#FCE762] shadow">
+                <span className="absolute top-3 left-3 bg-[#6D28D9] text-[#FFFDF7] text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded border border-[#FCE762] shadow">
                   {col.tag}
                 </span>
               </div>
@@ -64,14 +64,14 @@ export const FeaturedCollections: React.FC = () => {
                   {col.title}
                 </h3>
                 <div className="w-12 h-0.5 bg-[#FCE762]" />
-                <p className="text-sm text-[#FFFDED]/80 leading-relaxed font-light">
+                <p className="text-sm text-[#FFFDF7]/80 leading-relaxed font-light">
                   {col.description}
                 </p>
 
                 <div className="pt-2">
                   <Link
                     to="/shop"
-                    className="inline-flex items-center gap-2 bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] px-6 py-3 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] transition-all group"
+                    className="inline-flex items-center gap-2 bg-[#6D28D9] hover:bg-[#7C3AED] text-[#FFFDF7] px-6 py-3 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] transition-all group"
                   >
                     <span>Explore This Archive</span>
                     <ArrowRight className="w-4 h-4 text-[#FCE762] group-hover:translate-x-1 transition-transform" />

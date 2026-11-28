@@ -8,43 +8,43 @@ export default {
     extend: {
       colors: {
         maroon: {
-          50: '#F5F4FA',
-          100: '#E8E6F4',
-          200: '#F2CBD1',
-          300: '#FFB17A',
-          400: '#FFB17A',
-          500: '#4F4789',
-          600: '#4F4789',
-          700: '#4F4789',
-          800: '#201355', // signature deep royal maroon
-          900: '#201355',
-          950: '#150B3B',
+          50: '#FAF5FF',
+          100: '#F3E8FF',
+          200: '#E9D5FF',
+          300: '#D8B4FE',
+          400: '#C084FC',
+          500: '#A855F7',
+          600: '#9333EA',
+          700: '#7C3AED',
+          800: '#6D28D9', // signature vibrant royal purple
+          900: '#581C87',
+          950: '#3B0764',
         },
         gold: {
-          50: '#FFFDED',
-          100: '#F7F0DC',
-          200: '#EEE0B9',
-          300: '#FFB17A',
-          400: '#FCE762',
-          500: '#FCE762', // signature antique gold
-          600: '#EBCB28',
-          700: '#876433',
-          800: '#6B4D2B',
-          900: '#553E24',
+          50: '#FEFCE8',
+          100: '#FEF9C3',
+          200: '#FEF08A',
+          300: '#FDE047',
+          400: '#FACC15',
+          500: '#FCE762', // signature radiant festive yellow
+          600: '#EAB308',
+          700: '#CA8A04',
+          800: '#A16207',
+          900: '#854D0E',
         },
         ivory: {
-          50: '#FFFEFC',
-          100: '#FFFDED', // signature warm ivory background
-          200: '#FAF5DC',
-          300: '#FAF5DC',
-          400: '#D8C9B4',
-          500: '#C3B097',
+          50: '#FFFFFF',
+          100: '#FFFDF7', // signature bright luminous background
+          200: '#FEF9C3',
+          300: '#FEF08A',
+          400: '#FDE047',
+          500: '#FACC15',
         },
         charcoal: {
-          700: '#3D3430',
-          800: '#201355',
-          900: '#201355',
-          950: '#150B3B',
+          700: '#581C87',
+          800: '#3B0764',
+          900: '#2E1065',
+          950: '#1E0A3C',
         }
       },
       fontFamily: {
@@ -53,9 +53,9 @@ export default {
         sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
       },
       backgroundImage: {
-        'gold-shimmer': 'linear-gradient(135deg, #FFB17A 0%, #FCE762 50%, #9E7D37 100%)',
-        'maroon-silk': 'linear-gradient(145deg, #4F4789 0%, #201355 60%, #201355 100%)',
-        'ivory-gradient': 'linear-gradient(180deg, #FFFDED 0%, #FAF5DC 100%)',
+        'gold-shimmer': 'linear-gradient(135deg, #FDE047 0%, #FCE762 50%, #EAB308 100%)',
+        'maroon-silk': 'linear-gradient(145deg, #7C3AED 0%, #6D28D9 50%, #3B0764 100%)',
+        'ivory-gradient': 'linear-gradient(180deg, #FFFFFF 0%, #FEF9C3 100%)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-out forwards',

@@ -31,54 +31,54 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#201355] text-[#FFFDED] border-t-2 border-[#FCE762] pt-16 pb-12">
+    <footer className="bg-[#3B0764] text-[#FFFDF7] border-t-4 border-[#FCE762] pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Brand Pillars / Value Propositions Banner */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 mb-12 border-b border-[#FFFDED]/10">
           <div className="flex items-start gap-4">
-            <div className="p-3 bg-[#201355] rounded border border-[#FCE762]/40 text-[#FCE762]">
+            <div className="p-3 bg-[#6D28D9] rounded border border-[#FCE762]/40 text-[#FCE762]">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
               <h4 className="font-serif text-lg font-bold text-[#FCE762]">Silk Mark Certified</h4>
-              <p className="text-xs text-[#FFFDED]/70 mt-1">
+              <p className="text-xs text-[#FFFDF7]/70 mt-1">
                 100% pure mulberry natural silk tested by the Silk Mark Organization of India.
               </p>
             </div>
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="p-3 bg-[#201355] rounded border border-[#FCE762]/40 text-[#FCE762]">
+            <div className="p-3 bg-[#6D28D9] rounded border border-[#FCE762]/40 text-[#FCE762]">
               <Award className="w-6 h-6" />
             </div>
             <div>
               <h4 className="font-serif text-lg font-bold text-[#FCE762]">Pure Zari Guarantee</h4>
-              <p className="text-xs text-[#FFFDED]/70 mt-1">
+              <p className="text-xs text-[#FFFDF7]/70 mt-1">
                 Authentic silver thread dipped in 24k gold, crafted by generational master weavers.
               </p>
             </div>
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="p-3 bg-[#201355] rounded border border-[#FCE762]/40 text-[#FCE762]">
+            <div className="p-3 bg-[#6D28D9] rounded border border-[#FCE762]/40 text-[#FCE762]">
               <Package className="w-6 h-6" />
             </div>
             <div>
               <h4 className="font-serif text-lg font-bold text-[#FCE762]">Insured Global Delivery</h4>
-              <p className="text-xs text-[#FFFDED]/70 mt-1">
+              <p className="text-xs text-[#FFFDF7]/70 mt-1">
                 Express shipping across India & international courier to 40+ countries.
               </p>
             </div>
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="p-3 bg-[#201355] rounded border border-[#FCE762]/40 text-[#FCE762]">
+            <div className="p-3 bg-[#6D28D9] rounded border border-[#FCE762]/40 text-[#FCE762]">
               <RefreshCw className="w-6 h-6" />
             </div>
             <div>
               <h4 className="font-serif text-lg font-bold text-[#FCE762]">7-Day Exchange</h4>
-              <p className="text-xs text-[#FFFDED]/70 mt-1">
+              <p className="text-xs text-[#FFFDF7]/70 mt-1">
                 Hassle-free handover and dedicated bespoke stylist support.
               </p>
             </div>
@@ -94,12 +94,12 @@ export const Footer: React.FC = () => {
               <span className="font-display text-2xl font-bold tracking-widest text-[#FCE762]">
                 {BRAND_CONFIG.name}
               </span>
-              <p className="text-[10px] tracking-[0.25em] text-[#FFFDED]/80 uppercase -mt-1 font-sans">
+              <p className="text-[10px] tracking-[0.25em] text-[#FFFDF7]/80 uppercase -mt-1 font-sans">
                 {BRAND_CONFIG.subName}
               </p>
             </Link>
             
-            <p className="text-sm text-[#FFFDED]/80 leading-relaxed max-w-sm">
+            <p className="text-sm text-[#FFFDF7]/80 leading-relaxed max-w-sm">
               {BRAND_CONFIG.shortDesc} Each piece is an irreplaceable work of living heritage, woven with patience and devotion.
             </p>
 
@@ -109,7 +109,7 @@ export const Footer: React.FC = () => {
                 <Sparkles className="w-4 h-4" />
                 <span>Join the Royal Circle</span>
               </h5>
-              <p className="text-xs text-[#FFFDED]/70 mb-3">
+              <p className="text-xs text-[#FFFDF7]/70 mb-3">
                 Receive private invitations to preview new bridal weaves and enjoy 10% privilege discount.
               </p>
               <form onSubmit={handleSubscribe} className="flex max-w-md">
@@ -118,11 +118,11 @@ export const Footer: React.FC = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email address..."
-                  className="bg-[#201355] border border-[#FCE762]/40 text-sm px-3.5 py-2.5 rounded-l text-[#FFFDED] placeholder-[#FFFDED]/40 focus:outline-none focus:border-[#FCE762] flex-1"
+                  className="bg-[#6D28D9] border border-[#FCE762]/40 text-sm px-3.5 py-2.5 rounded-l text-[#FFFDF7] placeholder-[#FFFDED]/40 focus:outline-none focus:border-[#FCE762] flex-1"
                 />
                 <button
                   type="submit"
-                  className="bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] px-4 py-2.5 rounded-r font-medium text-xs uppercase tracking-wider border border-l-0 border-[#FCE762] flex items-center gap-1 transition-colors"
+                  className="bg-[#6D28D9] hover:bg-[#7C3AED] text-[#FFFDF7] px-4 py-2.5 rounded-r font-medium text-xs uppercase tracking-wider border border-l-0 border-[#FCE762] flex items-center gap-1 transition-colors"
                 >
                   <span>Subscribe</span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#FCE762]" />
@@ -136,7 +136,7 @@ export const Footer: React.FC = () => {
             <h4 className="font-serif text-base font-semibold text-[#FCE762] mb-4 tracking-wider uppercase">
               Silk Weaves
             </h4>
-            <ul className="space-y-2.5 text-sm text-[#FFFDED]/75">
+            <ul className="space-y-2.5 text-sm text-[#FFFDF7]/75">
               {CATEGORIES_DATA.slice(0, 6).map((cat) => (
                 <li key={cat.id}>
                   <Link
@@ -160,7 +160,7 @@ export const Footer: React.FC = () => {
             <h4 className="font-serif text-base font-semibold text-[#FCE762] mb-4 tracking-wider uppercase">
               Client Concierge
             </h4>
-            <ul className="space-y-2.5 text-sm text-[#FFFDED]/75">
+            <ul className="space-y-2.5 text-sm text-[#FFFDF7]/75">
               <li>
                 <Link to="/track-order" className="hover:text-[#FCE762] transition-colors">
                   Track Your Order
@@ -199,7 +199,7 @@ export const Footer: React.FC = () => {
             <h4 className="font-serif text-base font-semibold text-[#FCE762] mb-4 tracking-wider uppercase">
               Flagship Atelier
             </h4>
-            <div className="space-y-3 text-xs text-[#FFFDED]/75">
+            <div className="space-y-3 text-xs text-[#FFFDF7]/75">
               <p className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-[#FCE762] flex-shrink-0 mt-0.5" />
                 <span>{BRAND_CONFIG.contact.flagshipAddress}</span>
@@ -219,12 +219,12 @@ export const Footer: React.FC = () => {
 
               {/* Silk Mark Seal representation */}
               <div className="pt-2 mt-2 border-t border-[#FFFDED]/10 flex items-center gap-2">
-                <div className="w-8 h-8 rounded-full border border-[#FCE762] flex items-center justify-center bg-[#201355] text-[#FCE762] font-serif font-bold text-xs">
+                <div className="w-8 h-8 rounded-full border border-[#FCE762] flex items-center justify-center bg-[#6D28D9] text-[#FCE762] font-serif font-bold text-xs">
                   SM
                 </div>
                 <div>
                   <p className="text-[11px] font-semibold text-[#FCE762]">Authorized Silk Mark User</p>
-                  <p className="text-[10px] text-[#FFFDED]/60">License: {BRAND_CONFIG.silkMarkId}</p>
+                  <p className="text-[10px] text-[#FFFDF7]/60">License: {BRAND_CONFIG.silkMarkId}</p>
                 </div>
               </div>
             </div>
@@ -232,7 +232,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar: Copyright & Demonstration Note */}
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#FFFDED]/60">
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#FFFDF7]/60">
           <p>
             &copy; {new Date().getFullYear()} {BRAND_CONFIG.name}. All handloom weaves preserved.
           </p>
@@ -240,11 +240,11 @@ export const Footer: React.FC = () => {
           {/* Payment Icons Simulation */}
           <div className="flex items-center gap-2 flex-wrap text-[11px]">
             <span className="text-[#FCE762]">Secure Demonstration Payments:</span>
-            <span className="px-2 py-0.5 bg-[#201355] border border-[#FFFDED]/10 rounded">UPI / QR</span>
-            <span className="px-2 py-0.5 bg-[#201355] border border-[#FFFDED]/10 rounded">Visa</span>
-            <span className="px-2 py-0.5 bg-[#201355] border border-[#FFFDED]/10 rounded">Mastercard</span>
-            <span className="px-2 py-0.5 bg-[#201355] border border-[#FFFDED]/10 rounded">RuPay</span>
-            <span className="px-2 py-0.5 bg-[#201355] border border-[#FFFDED]/10 rounded">Net Banking</span>
+            <span className="px-2 py-0.5 bg-[#6D28D9] border border-[#FFFDED]/10 rounded">UPI / QR</span>
+            <span className="px-2 py-0.5 bg-[#6D28D9] border border-[#FFFDED]/10 rounded">Visa</span>
+            <span className="px-2 py-0.5 bg-[#6D28D9] border border-[#FFFDED]/10 rounded">Mastercard</span>
+            <span className="px-2 py-0.5 bg-[#6D28D9] border border-[#FFFDED]/10 rounded">RuPay</span>
+            <span className="px-2 py-0.5 bg-[#6D28D9] border border-[#FFFDED]/10 rounded">Net Banking</span>
           </div>
 
           <p className="text-[11px] text-[#FCE762] italic text-center md:text-right">

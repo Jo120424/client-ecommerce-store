@@ -5,21 +5,21 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 export const ShopByCategory: React.FC = () => {
   return (
-    <section className="py-20 bg-[#FFFDED] border-b border-[#FCE762]/20">
+    <section className="py-20 bg-[#FFFDF7] border-b border-[#FCE762]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789] flex items-center justify-center gap-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9] flex items-center justify-center gap-2">
             <span className="text-[#FFB17A]">✦</span>
             <span>The Handloom Pantheon</span>
             <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#201355]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#3B0764]">
             Shop by Saree Category
           </h2>
           <div className="w-16 h-0.5 bg-[#FFB17A] mx-auto" />
-          <p className="text-sm text-[#201355]/75 leading-relaxed font-light">
+          <p className="text-sm text-[#3B0764]/75 leading-relaxed font-light">
             From the sanctum sanctorum of Kanchipuram temple looms to the sacred ghats of Varanasi, explore eight celebrated Indian weaving traditions.
           </p>
         </div>
@@ -30,7 +30,7 @@ export const ShopByCategory: React.FC = () => {
             <Link
               key={cat.id}
               to={`/category/${cat.slug}`}
-              className="group relative rounded-sm overflow-hidden bg-[#FAF5DC] border border-[#FCE762]/30 hover:border-[#201355] transition-all duration-300 shadow hover:shadow-xl flex flex-col"
+              className="group relative rounded-sm overflow-hidden bg-[#FEF9C3] border border-[#FCE762]/30 hover:border-[#6D28D9] transition-all duration-300 shadow hover:shadow-xl flex flex-col"
             >
               {/* Image with zoom effect */}
               <div className="aspect-[4/5] overflow-hidden relative">
@@ -44,7 +44,7 @@ export const ShopByCategory: React.FC = () => {
 
                 {/* Featured Tag Badge */}
                 {cat.featuredTag && (
-                  <span className="absolute top-2.5 right-2.5 bg-[#201355]/90 text-[#FFFDED] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wide border border-[#FCE762]/50 shadow">
+                  <span className="absolute top-2.5 right-2.5 bg-[#6D28D9]/90 text-[#FFFDF7] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wide border border-[#FCE762]/50 shadow">
                     {cat.featuredTag}
                   </span>
                 )}
@@ -75,7 +75,7 @@ export const ShopByCategory: React.FC = () => {
         <div className="mt-12 text-center">
           <Link
             to="/shop"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#201355] hover:text-[#4F4789] border-b-2 border-[#FCE762] pb-1 hover:border-[#201355] transition-all"
+            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#3B0764] hover:text-[#6D28D9] border-b-2 border-[#FCE762] pb-1 hover:border-[#6D28D9] transition-all"
           >
             <span>Explore Complete {CATEGORIES_DATA.length} Category Catalogue</span>
             <ArrowRight className="w-3.5 h-3.5 text-[#FCE762]" />

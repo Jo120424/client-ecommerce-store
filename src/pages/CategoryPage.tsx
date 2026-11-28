@@ -19,11 +19,11 @@ export const CategoryPage: React.FC = () => {
   if (!category) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-20 text-center">
-        <h2 className="font-serif text-3xl font-bold text-[#201355]">Category Not Found</h2>
-        <p className="text-sm text-[#201355]/70 mt-2">The requested category could not be located.</p>
+        <h2 className="font-serif text-3xl font-bold text-[#3B0764]">Category Not Found</h2>
+        <p className="text-sm text-[#3B0764]/70 mt-2">The requested category could not be located.</p>
         <Link
           to="/shop"
-          className="mt-6 inline-flex items-center gap-2 bg-[#201355] text-white px-6 py-2.5 rounded text-xs uppercase font-semibold"
+          className="mt-6 inline-flex items-center gap-2 bg-[#6D28D9] text-white px-6 py-2.5 rounded text-xs uppercase font-semibold"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Return to Catalogue</span>
@@ -33,9 +33,9 @@ export const CategoryPage: React.FC = () => {
   }
 
   return (
-    <div className="bg-[#FFFDED] min-h-screen pb-20">
+    <div className="bg-[#FFFDF7] min-h-screen pb-20">
       {/* Category Hero Banner */}
-      <div className="relative bg-[#201355] text-[#FFFDED] py-16 sm:py-24 overflow-hidden border-b border-[#FCE762]">
+      <div className="relative bg-[#6D28D9] text-[#FFFDF7] py-16 sm:py-24 overflow-hidden border-b border-[#FCE762]">
         <img
           src={category.image}
           alt={category.name}
@@ -47,18 +47,18 @@ export const CategoryPage: React.FC = () => {
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-1.5 text-xs text-[#FCE762] uppercase tracking-wider font-medium">
             <Link to="/" className="hover:underline">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-[#FFFDED]/60" />
+            <ChevronRight className="w-3.5 h-3.5 text-[#FFFDF7]/60" />
             <Link to="/shop" className="hover:underline">Catalogue</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-[#FFFDED]/60" />
-            <span className="text-[#FFFDED]">{category.name}</span>
+            <ChevronRight className="w-3.5 h-3.5 text-[#FFFDF7]/60" />
+            <span className="text-[#FFFDF7]">{category.name}</span>
           </nav>
 
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#201355] border border-[#FCE762] rounded text-[11px] font-semibold text-[#FFFDED] tracking-wider uppercase">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#6D28D9] border border-[#FCE762] rounded text-[11px] font-semibold text-[#FFFDF7] tracking-wider uppercase">
             <ShieldCheck className="w-3.5 h-3.5 text-[#FCE762]" />
             <span>Silk Mark Certified Weaves</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-[#FFFDED]">
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-[#FFFDF7]">
             {category.name}
           </h1>
 
@@ -66,7 +66,7 @@ export const CategoryPage: React.FC = () => {
             "{category.subtitle}"
           </p>
 
-          <p className="text-sm text-[#FFFDED]/85 max-w-2xl font-light leading-relaxed">
+          <p className="text-sm text-[#FFFDF7]/85 max-w-2xl font-light leading-relaxed">
             {category.description}
           </p>
         </div>
@@ -75,12 +75,12 @@ export const CategoryPage: React.FC = () => {
       {/* Main Grid Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
         <div className="flex items-center justify-between pb-6 border-b border-[#FCE762]/20 mb-8">
-          <p className="text-xs font-semibold text-[#201355] uppercase tracking-wider">
+          <p className="text-xs font-semibold text-[#3B0764] uppercase tracking-wider">
             Showing {products.length} Masterpiece Weaves
           </p>
           <Link
             to="/shop"
-            className="text-xs text-[#201355] hover:underline font-semibold"
+            className="text-xs text-[#3B0764] hover:underline font-semibold"
           >
             Explore All Categories &rarr;
           </Link>
@@ -88,12 +88,12 @@ export const CategoryPage: React.FC = () => {
 
         {products.length === 0 ? (
           <div className="bg-white p-12 text-center rounded border border-[#FCE762]/30">
-            <p className="font-serif text-xl font-bold text-[#201355]">
+            <p className="font-serif text-xl font-bold text-[#3B0764]">
               New loom releases arriving soon for this category.
             </p>
             <Link
               to="/shop"
-              className="mt-4 inline-block bg-[#201355] text-white px-6 py-2 rounded text-xs uppercase font-semibold"
+              className="mt-4 inline-block bg-[#6D28D9] text-white px-6 py-2 rounded text-xs uppercase font-semibold"
             >
               Browse All Available Sarees
             </Link>

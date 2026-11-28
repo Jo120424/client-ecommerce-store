@@ -137,12 +137,12 @@ export const AdminPage: React.FC = () => {
   });
 
   return (
-    <div className="bg-[#FFFDED] min-h-screen pb-24 text-[#201355]">
+    <div className="bg-[#FFFDF7] min-h-screen pb-24 text-[#3B0764]">
       {/* Top Prototype Security Disclaimer Notice */}
-      <div className="bg-[#201355] text-[#FFFDED] py-2 px-4 text-xs border-b border-[#FCE762]">
+      <div className="bg-[#6D28D9] text-[#FFFDF7] py-2 px-4 text-xs border-b border-[#FCE762]">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="bg-[#FCE762] text-[#201355] px-2 py-0.5 rounded font-bold uppercase text-[10px]">
+            <span className="bg-[#FCE762] text-[#3B0764] px-2 py-0.5 rounded font-bold uppercase text-[10px]">
               Prototype Preview
             </span>
             <span>
@@ -161,11 +161,11 @@ export const AdminPage: React.FC = () => {
           <div>
             <div className="flex items-center gap-2">
               <Shield className="w-5 h-5 text-[#FCE762]" />
-              <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#201355]">
+              <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#3B0764]">
                 Atelier Merchant & Loom Portal
               </h1>
             </div>
-            <p className="text-xs text-[#201355]/70 mt-0.5">
+            <p className="text-xs text-[#3B0764]/70 mt-0.5">
               Manage inventory, oversee pit loom commissions, and update client order fulfillment statuses.
             </p>
           </div>
@@ -183,8 +183,8 @@ export const AdminPage: React.FC = () => {
                 onClick={() => setActiveTab(tab.id as any)}
                 className={`px-3.5 py-1.5 rounded text-xs font-semibold transition-all ${
                   activeTab === tab.id
-                    ? "bg-[#201355] text-white shadow"
-                    : "text-[#201355] hover:text-[#201355]"
+                    ? "bg-[#6D28D9] text-white shadow"
+                    : "text-[#3B0764] hover:text-[#3B0764]"
                 }`}
               >
                 {tab.label}
@@ -199,55 +199,55 @@ export const AdminPage: React.FC = () => {
             {/* Stat Metric Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-2">
-                <div className="flex items-center justify-between text-xs text-[#201355]/70 font-semibold uppercase">
+                <div className="flex items-center justify-between text-xs text-[#3B0764]/70 font-semibold uppercase">
                   <span>Gross Monthly Volume</span>
                   <span className="text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded text-[10px] font-bold flex items-center gap-0.5">
                     <TrendingUp className="w-3 h-3" /> +{ADMIN_SAMPLE_STATS.growthPercentage}%
                   </span>
                 </div>
-                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#201355]">
+                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#3B0764]">
                   {formatPrice(ADMIN_SAMPLE_STATS.monthlyRevenue)}
                 </p>
-                <p className="text-[11px] text-[#201355]/60">
+                <p className="text-[11px] text-[#3B0764]/60">
                   Target: {formatPrice(2000000)} across 4 flagship clusters
                 </p>
               </div>
 
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-2">
-                <div className="flex items-center justify-between text-xs text-[#201355]/70 font-semibold uppercase">
+                <div className="flex items-center justify-between text-xs text-[#3B0764]/70 font-semibold uppercase">
                   <span>Total Orders Handled</span>
                   <ShoppingBag className="w-4 h-4 text-[#FCE762]" />
                 </div>
-                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#201355]">
+                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#3B0764]">
                   {ADMIN_SAMPLE_STATS.totalOrders}
                 </p>
-                <p className="text-[11px] text-[#201355]/60">
+                <p className="text-[11px] text-[#3B0764]/60">
                   Avg Value: {formatPrice(ADMIN_SAMPLE_STATS.averageOrderValue)} / order
                 </p>
               </div>
 
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-2">
-                <div className="flex items-center justify-between text-xs text-[#201355]/70 font-semibold uppercase">
+                <div className="flex items-center justify-between text-xs text-[#3B0764]/70 font-semibold uppercase">
                   <span>Active Wooden Pit Looms</span>
                   <Layers className="w-4 h-4 text-[#FCE762]" />
                 </div>
-                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#201355]">
+                <p className="font-serif text-2xl sm:text-3xl font-bold text-[#3B0764]">
                   {ADMIN_SAMPLE_STATS.activeLooms} Looms
                 </p>
-                <p className="text-[11px] text-[#201355]/60">
+                <p className="text-[11px] text-[#3B0764]/60">
                   Kanchipuram (8), Varanasi (6), Arani (4)
                 </p>
               </div>
 
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-2">
-                <div className="flex items-center justify-between text-xs text-[#201355]/70 font-semibold uppercase">
+                <div className="flex items-center justify-between text-xs text-[#3B0764]/70 font-semibold uppercase">
                   <span>Silk Mark Quality Audit</span>
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                 </div>
                 <p className="font-serif text-2xl sm:text-3xl font-bold text-emerald-800">
                   {ADMIN_SAMPLE_STATS.silkMarkAuditedPercentage}%
                 </p>
-                <p className="text-[11px] text-[#201355]/60">
+                <p className="text-[11px] text-[#3B0764]/60">
                   Zero synthetic warp defects detected this quarter
                 </p>
               </div>
@@ -257,10 +257,10 @@ export const AdminPage: React.FC = () => {
             <div className="bg-white p-6 rounded border border-[#FCE762]/40 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="font-serif text-lg font-bold text-[#201355]">
+                  <h3 className="font-serif text-lg font-bold text-[#3B0764]">
                     Revenue by Handloom Category (Current Quarter)
                   </h3>
-                  <p className="text-xs text-[#201355]/70">
+                  <p className="text-xs text-[#3B0764]/70">
                     Demonstration distribution across bridal, festive, and everyday silks.
                   </p>
                 </div>
@@ -272,19 +272,19 @@ export const AdminPage: React.FC = () => {
               {/* Graphical Bar Breakdown */}
               <div className="space-y-3 pt-2">
                 {[
-                  { name: "Kanjivaram Silk Sarees", percentage: 48, revenue: 712800, color: "bg-[#201355]" },
-                  { name: "Banarasi Pure Katan Brocades", percentage: 26, revenue: 386100, color: "bg-[#4F4789]" },
+                  { name: "Kanjivaram Silk Sarees", percentage: 48, revenue: 712800, color: "bg-[#6D28D9]" },
+                  { name: "Banarasi Pure Katan Brocades", percentage: 26, revenue: 386100, color: "bg-[#7C3AED]" },
                   { name: "Soft Silk & Feathered Weaves", percentage: 14, revenue: 207900, color: "bg-[#FCE762]" },
                   { name: "Tussar & Organic Cottons", percentage: 12, revenue: 178200, color: "bg-[#3D3430]" }
                 ].map((item) => (
                   <div key={item.name} className="space-y-1">
                     <div className="flex justify-between text-xs font-semibold">
                       <span>{item.name}</span>
-                      <span className="text-[#201355]">
+                      <span className="text-[#3B0764]">
                         {formatPrice(item.revenue)} ({item.percentage}%)
                       </span>
                     </div>
-                    <div className="w-full bg-[#FFFDED] h-3 rounded-full overflow-hidden border border-[#FCE762]/20">
+                    <div className="w-full bg-[#FFFDF7] h-3 rounded-full overflow-hidden border border-[#FCE762]/20">
                       <div
                         className={`h-full ${item.color}`}
                         style={{ width: `${item.percentage}%` }}
@@ -298,12 +298,12 @@ export const AdminPage: React.FC = () => {
             {/* Recent Orders Preview */}
             <div className="bg-white p-6 rounded border border-[#FCE762]/40 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
-                <h3 className="font-serif text-lg font-bold text-[#201355]">
+                <h3 className="font-serif text-lg font-bold text-[#3B0764]">
                   Recent Client Commissions
                 </h3>
                 <button
                   onClick={() => setActiveTab("orders")}
-                  className="text-xs text-[#201355] hover:underline font-semibold"
+                  className="text-xs text-[#3B0764] hover:underline font-semibold"
                 >
                   View All Orders &rarr;
                 </button>
@@ -313,14 +313,14 @@ export const AdminPage: React.FC = () => {
                 {orders.slice(0, 3).map((o) => (
                   <div key={o.id} className="py-3 flex items-center justify-between text-xs">
                     <div>
-                      <span className="font-bold text-[#201355]">{o.orderNumber}</span>
-                      <span className="text-[#201355]/60 ml-2">{o.customerName}</span>
-                      <p className="text-[11px] text-[#201355]/70 mt-0.5">
+                      <span className="font-bold text-[#3B0764]">{o.orderNumber}</span>
+                      <span className="text-[#3B0764]/60 ml-2">{o.customerName}</span>
+                      <p className="text-[11px] text-[#3B0764]/70 mt-0.5">
                         {o.items.length} item(s) · {o.paymentMethod}
                       </p>
                     </div>
                     <div className="text-right">
-                      <span className="font-serif font-bold text-sm text-[#201355]">
+                      <span className="font-serif font-bold text-sm text-[#3B0764]">
                         {formatPrice(o.total)}
                       </span>
                       <p className="text-[10px] text-emerald-700 font-semibold">{o.status}</p>
@@ -345,14 +345,14 @@ export const AdminPage: React.FC = () => {
                     placeholder="Search by title or SKU..."
                     value={productSearch}
                     onChange={(e) => setProductSearch(e.target.value)}
-                    className="w-full text-xs pl-8 pr-3 py-2 bg-[#FFFDED] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#201355]"
+                    className="w-full text-xs pl-8 pr-3 py-2 bg-[#FFFDF7] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#6D28D9]"
                   />
                 </div>
 
                 <select
                   value={selectedCategoryFilter}
                   onChange={(e) => setSelectedCategoryFilter(e.target.value)}
-                  className="text-xs bg-[#FFFDED] border border-[#FCE762]/50 rounded px-2.5 py-2 font-medium"
+                  className="text-xs bg-[#FFFDF7] border border-[#FCE762]/50 rounded px-2.5 py-2 font-medium"
                 >
                   <option value="all">All Categories</option>
                   {CATEGORIES_DATA.map((cat) => (
@@ -365,7 +365,7 @@ export const AdminPage: React.FC = () => {
 
               <button
                 onClick={() => setShowAddModal(true)}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 bg-[#201355] hover:bg-[#4F4789] text-white px-4 py-2.5 rounded text-xs font-bold uppercase tracking-wider border border-[#FCE762] shadow transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 bg-[#6D28D9] hover:bg-[#7C3AED] text-white px-4 py-2.5 rounded text-xs font-bold uppercase tracking-wider border border-[#FCE762] shadow transition-colors"
               >
                 <Plus className="w-4 h-4 text-[#FCE762]" />
                 <span>Add New Saree Weave</span>
@@ -375,7 +375,7 @@ export const AdminPage: React.FC = () => {
             {/* Products Table */}
             <div className="bg-white rounded border border-[#FCE762]/30 overflow-x-auto shadow-sm">
               <table className="w-full text-left text-xs">
-                <thead className="bg-[#FAF5DC]/80 text-[#201355] border-b border-[#FCE762]/30 font-semibold uppercase tracking-wider">
+                <thead className="bg-[#FEF9C3]/80 text-[#3B0764] border-b border-[#FCE762]/30 font-semibold uppercase tracking-wider">
                   <tr>
                     <th className="p-3.5">Weave & Thumbnail</th>
                     <th className="p-3.5">SKU & Origin</th>
@@ -388,36 +388,36 @@ export const AdminPage: React.FC = () => {
                 </thead>
                 <tbody className="divide-y divide-[#FCE762]/15">
                   {filteredProducts.map((p) => (
-                    <tr key={p.id} className="hover:bg-[#FFFDED] transition-colors">
+                    <tr key={p.id} className="hover:bg-[#FFFDF7] transition-colors">
                       <td className="p-3.5">
                         <div className="flex items-center gap-3">
                           <img
                             src={p.images[0]}
                             alt={p.name}
-                            className="w-10 h-12 object-cover rounded bg-[#FAF5DC] border border-[#FCE762]/30"
+                            className="w-10 h-12 object-cover rounded bg-[#FEF9C3] border border-[#FCE762]/30"
                           />
                           <div>
                             <Link
                               to={`/product/${p.id}`}
-                              className="font-serif font-bold text-sm text-[#201355] hover:text-[#201355]"
+                              className="font-serif font-bold text-sm text-[#3B0764] hover:text-[#3B0764]"
                             >
                               {p.name}
                             </Link>
-                            <p className="text-[10px] text-[#201355]/60">{p.fabric}</p>
+                            <p className="text-[10px] text-[#3B0764]/60">{p.fabric}</p>
                           </div>
                         </div>
                       </td>
 
                       <td className="p-3.5">
-                        <span className="font-mono text-[11px] font-semibold text-[#201355]">
+                        <span className="font-mono text-[11px] font-semibold text-[#3B0764]">
                           {p.sku}
                         </span>
-                        <p className="text-[10px] text-[#201355]/60">{p.loomOrigin}</p>
+                        <p className="text-[10px] text-[#3B0764]/60">{p.loomOrigin}</p>
                       </td>
 
-                      <td className="p-3.5 text-[#201355]/80">{p.category}</td>
+                      <td className="p-3.5 text-[#3B0764]/80">{p.category}</td>
 
-                      <td className="p-3.5 font-serif font-bold text-sm text-[#201355]">
+                      <td className="p-3.5 font-serif font-bold text-sm text-[#3B0764]">
                         {formatPrice(p.price)}
                       </td>
 
@@ -440,7 +440,7 @@ export const AdminPage: React.FC = () => {
                       <td className="p-3.5 text-right space-x-2">
                         <button
                           onClick={() => handleToggleStock(p.id)}
-                          className="text-xs text-[#201355] hover:underline font-semibold"
+                          className="text-xs text-[#3B0764] hover:underline font-semibold"
                         >
                           Toggle Stock
                         </button>
@@ -472,11 +472,11 @@ export const AdminPage: React.FC = () => {
                   placeholder="Search by Order #, Customer Name, or Email..."
                   value={orderSearch}
                   onChange={(e) => setOrderSearch(e.target.value)}
-                  className="w-full text-xs pl-8 pr-3 py-2 bg-[#FFFDED] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#201355]"
+                  className="w-full text-xs pl-8 pr-3 py-2 bg-[#FFFDF7] border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#6D28D9]"
                 />
               </div>
 
-              <span className="text-xs font-semibold text-[#201355]">
+              <span className="text-xs font-semibold text-[#3B0764]">
                 Total Orders: {orders.length}
               </span>
             </div>
@@ -484,7 +484,7 @@ export const AdminPage: React.FC = () => {
             {/* Orders Table */}
             <div className="bg-white rounded border border-[#FCE762]/30 overflow-x-auto shadow-sm">
               <table className="w-full text-left text-xs">
-                <thead className="bg-[#FAF5DC]/80 text-[#201355] border-b border-[#FCE762]/30 font-semibold uppercase tracking-wider">
+                <thead className="bg-[#FEF9C3]/80 text-[#3B0764] border-b border-[#FCE762]/30 font-semibold uppercase tracking-wider">
                   <tr>
                     <th className="p-3.5">Order Number</th>
                     <th className="p-3.5">Date & Time</th>
@@ -497,36 +497,36 @@ export const AdminPage: React.FC = () => {
                 </thead>
                 <tbody className="divide-y divide-[#FCE762]/15">
                   {filteredOrders.map((ord) => (
-                    <tr key={ord.id} className="hover:bg-[#FFFDED] transition-colors">
-                      <td className="p-3.5 font-bold text-[#201355] font-mono">
+                    <tr key={ord.id} className="hover:bg-[#FFFDF7] transition-colors">
+                      <td className="p-3.5 font-bold text-[#3B0764] font-mono">
                         {ord.orderNumber}
                       </td>
 
-                      <td className="p-3.5 text-[#201355]/70">{ord.date}</td>
+                      <td className="p-3.5 text-[#3B0764]/70">{ord.date}</td>
 
                       <td className="p-3.5">
-                        <p className="font-semibold text-[#201355]">{ord.customerName}</p>
-                        <p className="text-[10px] text-[#201355]/60">
+                        <p className="font-semibold text-[#3B0764]">{ord.customerName}</p>
+                        <p className="text-[10px] text-[#3B0764]/60">
                           {ord.shippingAddress.city}, {ord.shippingAddress.state}
                         </p>
                       </td>
 
                       <td className="p-3.5">
                         <span className="font-semibold">{ord.items.length} Saree(s)</span>
-                        <p className="text-[10px] text-[#201355] truncate max-w-xs">
+                        <p className="text-[10px] text-[#3B0764] truncate max-w-xs">
                           {ord.items[0]?.productName}
                         </p>
                       </td>
 
                       <td className="p-3.5">
-                        <span className="font-serif font-bold text-sm text-[#201355]">
+                        <span className="font-serif font-bold text-sm text-[#3B0764]">
                           {formatPrice(ord.total)}
                         </span>
-                        <p className="text-[10px] text-[#201355]/60">{ord.paymentMethod}</p>
+                        <p className="text-[10px] text-[#3B0764]/60">{ord.paymentMethod}</p>
                       </td>
 
                       <td className="p-3.5">
-                        <span className="px-2.5 py-1 rounded bg-[#201355]/10 text-[#201355] border border-[#201355]/30 font-semibold text-[11px]">
+                        <span className="px-2.5 py-1 rounded bg-[#6D28D9]/10 text-[#3B0764] border border-[#6D28D9]/30 font-semibold text-[11px]">
                           {ord.status}
                         </span>
                       </td>
@@ -538,7 +538,7 @@ export const AdminPage: React.FC = () => {
                           onChange={(e) =>
                             handleUpdateOrderStatus(ord.id, e.target.value as OrderStatus)
                           }
-                          className="bg-white border border-[#FCE762] text-xs text-[#201355] rounded px-2 py-1 font-semibold focus:outline-none cursor-pointer"
+                          className="bg-white border border-[#FCE762] text-xs text-[#3B0764] rounded px-2 py-1 font-semibold focus:outline-none cursor-pointer"
                         >
                           <option value="Pending Inspection">Pending Inspection</option>
                           <option value="Weaving in Loom">Weaving in Loom</option>
@@ -560,39 +560,39 @@ export const AdminPage: React.FC = () => {
           <div className="space-y-6 pt-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-3">
-                <h4 className="font-serif text-base font-bold text-[#201355]">
+                <h4 className="font-serif text-base font-bold text-[#3B0764]">
                   Kanchipuram Temple Looms
                 </h4>
-                <p className="text-xs text-[#201355]/70 leading-relaxed font-light">
+                <p className="text-xs text-[#3B0764]/70 leading-relaxed font-light">
                   8 active Korvai pit looms in Chinna Kanchipuram. 3 bridal commissions currently progressing with certified 24k electroplated silver bullion zari.
                 </p>
-                <div className="pt-2 text-xs font-semibold text-[#201355] border-t border-[#FCE762]/20 flex justify-between">
+                <div className="pt-2 text-xs font-semibold text-[#3B0764] border-t border-[#FCE762]/20 flex justify-between">
                   <span>Capacity: 85%</span>
                   <span>Est. Completion: 12 days</span>
                 </div>
               </div>
 
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-3">
-                <h4 className="font-serif text-base font-bold text-[#201355]">
+                <h4 className="font-serif text-base font-bold text-[#3B0764]">
                   Varanasi Madanpura Guild
                 </h4>
-                <p className="text-xs text-[#201355]/70 leading-relaxed font-light">
+                <p className="text-xs text-[#3B0764]/70 leading-relaxed font-light">
                   6 handlooms dedicated to pure Kadhwa jaals and Shikargah motifs on Katan silk. Zero loose reverse threads verified.
                 </p>
-                <div className="pt-2 text-xs font-semibold text-[#201355] border-t border-[#FCE762]/20 flex justify-between">
+                <div className="pt-2 text-xs font-semibold text-[#3B0764] border-t border-[#FCE762]/20 flex justify-between">
                   <span>Capacity: 92%</span>
                   <span>Est. Completion: 18 days</span>
                 </div>
               </div>
 
               <div className="bg-white p-5 rounded border border-[#FCE762]/40 shadow-sm space-y-3">
-                <h4 className="font-serif text-base font-bold text-[#201355]">
+                <h4 className="font-serif text-base font-bold text-[#3B0764]">
                   Bengal Wild Tussar Clusters
                 </h4>
-                <p className="text-xs text-[#201355]/70 leading-relaxed font-light">
+                <p className="text-xs text-[#3B0764]/70 leading-relaxed font-light">
                   4 women artisan co-operatives in Santiniketan executing traditional Kantha running needlework on wild forest ghicha silk.
                 </p>
-                <div className="pt-2 text-xs font-semibold text-[#201355] border-t border-[#FCE762]/20 flex justify-between">
+                <div className="pt-2 text-xs font-semibold text-[#3B0764] border-t border-[#FCE762]/20 flex justify-between">
                   <span>Capacity: 70%</span>
                   <span>Est. Completion: 7 days</span>
                 </div>
@@ -601,11 +601,11 @@ export const AdminPage: React.FC = () => {
 
             {/* Low Inventory Warnings */}
             <div className="bg-white p-6 rounded border border-[#FCE762]/40 shadow-sm space-y-4">
-              <h3 className="font-serif text-lg font-bold text-[#201355] flex items-center gap-2">
+              <h3 className="font-serif text-lg font-bold text-[#3B0764] flex items-center gap-2">
                 <AlertTriangle className="w-5 h-5 text-amber-600" />
                 <span>Low Stock Loom Recommissioning Alerts</span>
               </h3>
-              <p className="text-xs text-[#201355]/70">
+              <p className="text-xs text-[#3B0764]/70">
                 The following master sarees have 2 or fewer pieces left in inventory vault.
               </p>
 
@@ -615,8 +615,8 @@ export const AdminPage: React.FC = () => {
                   .map((p) => (
                     <div key={p.id} className="py-3 flex items-center justify-between text-xs">
                       <div>
-                        <span className="font-bold text-[#201355]">{p.name}</span>
-                        <p className="text-[11px] text-[#201355]">
+                        <span className="font-bold text-[#3B0764]">{p.name}</span>
+                        <p className="text-[11px] text-[#3B0764]">
                           SKU: {p.sku} · {p.category}
                         </p>
                       </div>
@@ -633,7 +633,7 @@ export const AdminPage: React.FC = () => {
                             );
                             showToast("Loom Recommissioned", `Added +5 pieces to ${p.name}`);
                           }}
-                          className="block text-[11px] text-[#201355] hover:underline font-semibold mt-1"
+                          className="block text-[11px] text-[#3B0764] hover:underline font-semibold mt-1"
                         >
                           Recommission +5 &rarr;
                         </button>
@@ -654,14 +654,14 @@ export const AdminPage: React.FC = () => {
             className="fixed inset-0 bg-black/60 backdrop-blur-sm"
             onClick={() => setShowAddModal(false)}
           />
-          <div className="relative w-full max-w-lg bg-[#FFFDED] rounded border-2 border-[#FCE762] shadow-2xl p-6 z-10 animate-fade-in">
+          <div className="relative w-full max-w-lg bg-[#FFFDF7] rounded border-2 border-[#FCE762] shadow-2xl p-6 z-10 animate-fade-in">
             <div className="flex items-center justify-between pb-3 border-b border-[#FCE762]/30">
-              <h3 className="font-serif text-lg font-bold text-[#201355]">
+              <h3 className="font-serif text-lg font-bold text-[#3B0764]">
                 Commission & Add New Saree
               </h3>
               <button
                 onClick={() => setShowAddModal(false)}
-                className="p-1 text-[#201355] hover:text-[#201355]"
+                className="p-1 text-[#3B0764] hover:text-[#3B0764]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -737,7 +737,7 @@ export const AdminPage: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 py-2.5 bg-[#201355] text-white rounded font-bold uppercase tracking-wider"
+                  className="flex-1 py-2.5 bg-[#6D28D9] text-white rounded font-bold uppercase tracking-wider"
                 >
                   Create Saree
                 </button>

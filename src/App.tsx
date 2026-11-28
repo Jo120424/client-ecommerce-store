@@ -44,7 +44,7 @@ export const AppContent: React.FC = () => {
   const [searchOpen, setSearchOpen] = useState(false);
 
   return (
-    <div className="flex flex-col min-h-screen bg-[#FFFDED] text-[#201355] selection:bg-[#201355] selection:text-[#FFFDED]">
+    <div className="flex flex-col min-h-screen bg-[#FFFDF7] text-[#3B0764] selection:bg-[#FCE762] selection:text-[#3B0764]">
       <ScrollToTopOnRoute />
       
       {/* 1. Prototype Notice Banner */}

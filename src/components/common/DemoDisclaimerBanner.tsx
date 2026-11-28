@@ -8,14 +8,14 @@ export const DemoDisclaimerBanner: React.FC = () => {
   if (dismissed) return null;
 
   return (
-    <div className="bg-[#201355] text-[#FFFDED] text-xs py-1.5 px-3 border-b border-[#FCE762]/40 relative z-30">
+    <div className="bg-[#6D28D9] text-[#FFFDF7] text-xs py-1.5 px-3 border-b border-[#FCE762]/40 relative z-30">
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="inline-flex items-center gap-1 bg-[#FCE762] text-[#201355] font-bold px-1.5 py-0.5 rounded text-[10px] uppercase tracking-wider">
+          <span className="inline-flex items-center gap-1 bg-[#FCE762] text-[#3B0764] font-bold px-1.5 py-0.5 rounded text-[10px] uppercase tracking-wider">
             <Sparkles className="w-3 h-3" />
             Client Preview
           </span>
-          <span className="text-[#FFFDED]/90">
+          <span className="text-[#FFFDF7]/90">
             Interactive Frontend Prototype for Client Approval. Demonstration data only.
           </span>
         </div>
@@ -30,7 +30,7 @@ export const DemoDisclaimerBanner: React.FC = () => {
           </Link>
           <button
             onClick={() => setDismissed(true)}
-            className="text-[#FFFDED]/60 hover:text-white p-0.5"
+            className="text-[#FFFDF7]/60 hover:text-white p-0.5"
             aria-label="Dismiss banner"
           >
             <X className="w-3.5 h-3.5" />

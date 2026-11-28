@@ -5,22 +5,22 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 export const ShopByOccasion: React.FC = () => {
   return (
-    <section className="py-20 bg-[#FAF5DC] border-b border-[#FCE762]/25">
+    <section className="py-20 bg-[#FEF9C3] border-b border-[#FCE762]/25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div className="space-y-2">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789] flex items-center gap-1.5">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9] flex items-center gap-1.5">
               <span className="text-[#FFB17A]">✦</span>
               <span>Curated for Your Milestones</span>
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#201355]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#3B0764]">
               Shop by Occasion
             </h2>
             <div className="w-12 h-0.5 bg-[#FFB17A]" />
           </div>
-          <p className="text-sm text-[#201355]/70 max-w-md mt-4 md:mt-0 font-light">
+          <p className="text-sm text-[#3B0764]/70 max-w-md mt-4 md:mt-0 font-light">
             Whether for sacred bridal vows or daily poise, find weaves crafted with the exact gravity your moment deserves.
           </p>
         </div>
@@ -31,7 +31,7 @@ export const ShopByOccasion: React.FC = () => {
             <Link
               key={occ.id}
               to={`/occasion/${occ.slug}`}
-              className={`group relative rounded-sm overflow-hidden bg-[#FFFDED] border border-[#FCE762]/30 hover:border-[#201355] shadow-md hover:shadow-xl transition-all duration-300 flex flex-col ${
+              className={`group relative rounded-sm overflow-hidden bg-[#FFFDF7] border border-[#FCE762]/30 hover:border-[#6D28D9] shadow-md hover:shadow-xl transition-all duration-300 flex flex-col ${
                 idx === 0 || idx === 1 ? "lg:col-span-1 min-h-[380px]" : "min-h-[380px]"
               }`}
             >
@@ -45,7 +45,7 @@ export const ShopByOccasion: React.FC = () => {
 
               {/* Occasion Badge */}
               <div className="absolute top-3 left-3 z-10">
-                <span className="bg-[#201355] text-[#FFFDED] text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border border-[#FCE762]/40">
+                <span className="bg-[#6D28D9] text-[#FFFDF7] text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border border-[#FCE762]/40">
                   {occ.badgeText}
                 </span>
               </div>

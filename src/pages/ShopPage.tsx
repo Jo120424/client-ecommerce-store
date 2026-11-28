@@ -184,19 +184,19 @@ export const ShopPage: React.FC = () => {
     searchQuery.trim() !== "";
 
   return (
-    <div className="bg-[#FFFDED] min-h-screen pb-20">
+    <div className="bg-[#FFFDF7] min-h-screen pb-20">
       {/* Page Header Banner */}
-      <div className="bg-[#FAF5DC] border-b border-[#FCE762]/30 py-12 px-4 sm:px-6 lg:px-8">
+      <div className="bg-[#FEF9C3] border-b border-[#FCE762]/30 py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789] flex items-center justify-center gap-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6D28D9] flex items-center justify-center gap-2">
             <span className="text-[#FFB17A]">✦</span>
             <span>The Handwoven Treasury</span>
             <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#201355]">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3B0764]">
             All Silk Sarees & Royal Weaves
           </h1>
-          <p className="text-sm text-[#201355]/75 max-w-xl mx-auto font-light leading-relaxed">
+          <p className="text-sm text-[#3B0764]/75 max-w-xl mx-auto font-light leading-relaxed">
             Discover {PRODUCTS_DATA.length} certified masterpieces woven on traditional pit looms across Kanchipuram, Varanasi, Chanderi, and Bengal clusters.
           </p>
         </div>
@@ -210,20 +210,20 @@ export const ShopPage: React.FC = () => {
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileFilterOpen(true)}
-              className="lg:hidden flex items-center gap-2 bg-white border border-[#FCE762] px-3.5 py-2 rounded text-xs font-semibold text-[#201355] shadow-sm"
+              className="lg:hidden flex items-center gap-2 bg-white border border-[#FCE762] px-3.5 py-2 rounded text-xs font-semibold text-[#3B0764] shadow-sm"
             >
               <SlidersHorizontal className="w-4 h-4 text-[#FCE762]" />
               <span>Filters {hasActiveFilters && "•"}</span>
             </button>
 
-            <span className="text-xs font-medium text-[#201355]/70">
-              Showing <strong className="text-[#201355]">{filteredProducts.length}</strong> of {PRODUCTS_DATA.length} Heirlooms
+            <span className="text-xs font-medium text-[#3B0764]/70">
+              Showing <strong className="text-[#3B0764]">{filteredProducts.length}</strong> of {PRODUCTS_DATA.length} Heirlooms
             </span>
 
             {hasActiveFilters && (
               <button
                 onClick={resetFilters}
-                className="text-xs text-[#201355] hover:underline flex items-center gap-1 font-semibold ml-2"
+                className="text-xs text-[#3B0764] hover:underline flex items-center gap-1 font-semibold ml-2"
               >
                 <RotateCcw className="w-3 h-3" />
                 <span>Reset All</span>
@@ -241,12 +241,12 @@ export const ShopPage: React.FC = () => {
                 placeholder="Search in catalogue..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full text-xs pl-8 pr-3 py-2 bg-white border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#201355]"
+                className="w-full text-xs pl-8 pr-3 py-2 bg-white border border-[#FCE762]/50 rounded focus:outline-none focus:border-[#6D28D9]"
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery("")}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#201355]/50 hover:text-[#201355]"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#3B0764]/50 hover:text-[#3B0764]"
                 >
                   <X className="w-3 h-3" />
                 </button>
@@ -255,11 +255,11 @@ export const ShopPage: React.FC = () => {
 
             {/* Sort Dropdown */}
             <div className="flex items-center gap-2 text-xs">
-              <span className="text-[#201355]/70 hidden sm:inline">Sort:</span>
+              <span className="text-[#3B0764]/70 hidden sm:inline">Sort:</span>
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="bg-white border border-[#FCE762]/50 text-xs text-[#201355] rounded px-3 py-2 focus:outline-none focus:border-[#201355] font-medium cursor-pointer"
+                className="bg-white border border-[#FCE762]/50 text-xs text-[#3B0764] rounded px-3 py-2 focus:outline-none focus:border-[#6D28D9] font-medium cursor-pointer"
               >
                 <option value="featured">Featured Curations</option>
                 <option value="price-asc">Price: Low to High</option>
@@ -274,7 +274,7 @@ export const ShopPage: React.FC = () => {
               <button
                 onClick={() => setGridColumns(3)}
                 className={`p-1 rounded transition-colors ${
-                  gridColumns === 3 ? "bg-[#201355] text-white" : "text-[#201355]/60 hover:text-[#201355]"
+                  gridColumns === 3 ? "bg-[#6D28D9] text-white" : "text-[#3B0764]/60 hover:text-[#3B0764]"
                 }`}
                 title="3 Columns Grid"
               >
@@ -283,7 +283,7 @@ export const ShopPage: React.FC = () => {
               <button
                 onClick={() => setGridColumns(4)}
                 className={`p-1 rounded transition-colors ${
-                  gridColumns === 4 ? "bg-[#201355] text-white" : "text-[#201355]/60 hover:text-[#201355]"
+                  gridColumns === 4 ? "bg-[#6D28D9] text-white" : "text-[#3B0764]/60 hover:text-[#3B0764]"
                 }`}
                 title="4 Columns Grid"
               >
@@ -296,14 +296,14 @@ export const ShopPage: React.FC = () => {
         {/* Active Filter Pills Bar */}
         {hasActiveFilters && (
           <div className="flex items-center gap-2 flex-wrap py-4 border-b border-[#FCE762]/15">
-            <span className="text-[11px] font-semibold text-[#201355] uppercase tracking-wider">
+            <span className="text-[11px] font-semibold text-[#3B0764] uppercase tracking-wider">
               Active Filters:
             </span>
 
             {selectedCategories.map((c) => (
               <span
                 key={c}
-                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#201355] px-2.5 py-0.5 rounded-full"
+                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#3B0764] px-2.5 py-0.5 rounded-full"
               >
                 <span>{c}</span>
                 <button
@@ -318,7 +318,7 @@ export const ShopPage: React.FC = () => {
             {selectedOccasions.map((o) => (
               <span
                 key={o}
-                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#201355] px-2.5 py-0.5 rounded-full"
+                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#3B0764] px-2.5 py-0.5 rounded-full"
               >
                 <span>{o}</span>
                 <button
@@ -333,7 +333,7 @@ export const ShopPage: React.FC = () => {
             {selectedFabrics.map((f) => (
               <span
                 key={f}
-                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#201355] px-2.5 py-0.5 rounded-full"
+                className="inline-flex items-center gap-1 text-xs bg-white border border-[#FCE762] text-[#3B0764] px-2.5 py-0.5 rounded-full"
               >
                 <span>{f}</span>
                 <button
@@ -346,7 +346,7 @@ export const ShopPage: React.FC = () => {
             ))}
 
             {silkMarkOnly && (
-              <span className="inline-flex items-center gap-1 text-xs bg-[#201355] text-white px-2.5 py-0.5 rounded-full">
+              <span className="inline-flex items-center gap-1 text-xs bg-[#6D28D9] text-white px-2.5 py-0.5 rounded-full">
                 <span>Silk Mark Only</span>
                 <button onClick={() => setSilkMarkOnly(false)}>
                   <X className="w-3 h-3" />
@@ -363,39 +363,39 @@ export const ShopPage: React.FC = () => {
           <aside className="hidden lg:block space-y-6 pr-4 border-r border-[#FCE762]/20">
             {/* Silk Mark Quick Toggle */}
             <div className="p-3.5 bg-white rounded border border-[#FCE762]/40 shadow-sm space-y-2">
-              <label className="flex items-center gap-2 cursor-pointer text-xs font-semibold text-[#201355]">
+              <label className="flex items-center gap-2 cursor-pointer text-xs font-semibold text-[#3B0764]">
                 <input
                   type="checkbox"
                   checked={silkMarkOnly}
                   onChange={(e) => setSilkMarkOnly(e.target.checked)}
-                  className="rounded text-[#201355] focus:ring-[#FCE762]"
+                  className="rounded text-[#3B0764] focus:ring-[#FCE762]"
                 />
                 <ShieldCheck className="w-4 h-4 text-[#FCE762]" />
                 <span>Silk Mark Certified Only</span>
               </label>
-              <p className="text-[10px] text-[#201355]/60 pl-6">
+              <p className="text-[10px] text-[#3B0764]/60 pl-6">
                 Filters for tested 100% pure mulberry and wild natural silks.
               </p>
             </div>
 
             {/* In Stock Only */}
-            <div className="flex items-center justify-between text-xs font-medium text-[#201355]">
+            <div className="flex items-center justify-between text-xs font-medium text-[#3B0764]">
               <span>In-Stock Ready to Ship</span>
               <input
                 type="checkbox"
                 checked={inStockOnly}
                 onChange={(e) => setInStockOnly(e.target.checked)}
-                className="rounded text-[#201355] focus:ring-[#FCE762]"
+                className="rounded text-[#3B0764] focus:ring-[#FCE762]"
               />
             </div>
 
             {/* Price Filter Slider */}
             <div className="space-y-2 pt-2 border-t border-[#FCE762]/20">
               <div className="flex justify-between items-center text-xs">
-                <span className="font-semibold text-[#201355] uppercase tracking-wider">
+                <span className="font-semibold text-[#3B0764] uppercase tracking-wider">
                   Price Limit
                 </span>
-                <span className="font-bold text-[#201355]">{formatPrice(maxPrice)}</span>
+                <span className="font-bold text-[#3B0764]">{formatPrice(maxPrice)}</span>
               </div>
               <input
                 type="range"
@@ -406,7 +406,7 @@ export const ShopPage: React.FC = () => {
                 onChange={(e) => setMaxPrice(Number(e.target.value))}
                 className="w-full accent-[#201355] cursor-pointer"
               />
-              <div className="flex justify-between text-[10px] text-[#201355]/60">
+              <div className="flex justify-between text-[10px] text-[#3B0764]/60">
                 <span>₹4,000</span>
                 <span>₹60,000</span>
               </div>
@@ -414,14 +414,14 @@ export const ShopPage: React.FC = () => {
 
             {/* Categories Filter */}
             <div className="space-y-2.5 pt-4 border-t border-[#FCE762]/20">
-              <h4 className="font-serif text-sm font-bold text-[#201355] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
                 Saree Categories
               </h4>
               <div className="space-y-1.5 max-h-56 overflow-y-auto pr-1">
                 {CATEGORIES_DATA.map((cat) => (
                   <label
                     key={cat.id}
-                    className="flex items-center justify-between text-xs text-[#201355] hover:text-[#201355] cursor-pointer"
+                    className="flex items-center justify-between text-xs text-[#3B0764] hover:text-[#3B0764] cursor-pointer"
                   >
                     <div className="flex items-center gap-2">
                       <input
@@ -434,11 +434,11 @@ export const ShopPage: React.FC = () => {
                             setSelectedCategories((prev) => prev.filter((i) => i !== cat.name));
                           }
                         }}
-                        className="rounded text-[#201355] focus:ring-[#FCE762]"
+                        className="rounded text-[#3B0764] focus:ring-[#FCE762]"
                       />
                       <span>{cat.name}</span>
                     </div>
-                    <span className="text-[10px] text-[#201355]/50">({cat.itemCount})</span>
+                    <span className="text-[10px] text-[#3B0764]/50">({cat.itemCount})</span>
                   </label>
                 ))}
               </div>
@@ -446,14 +446,14 @@ export const ShopPage: React.FC = () => {
 
             {/* Occasions Filter */}
             <div className="space-y-2.5 pt-4 border-t border-[#FCE762]/20">
-              <h4 className="font-serif text-sm font-bold text-[#201355] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
                 Occasions
               </h4>
               <div className="space-y-1.5">
                 {OCCASIONS_DATA.map((occ) => (
                   <label
                     key={occ.id}
-                    className="flex items-center justify-between text-xs text-[#201355] hover:text-[#201355] cursor-pointer"
+                    className="flex items-center justify-between text-xs text-[#3B0764] hover:text-[#3B0764] cursor-pointer"
                   >
                     <div className="flex items-center gap-2">
                       <input
@@ -466,7 +466,7 @@ export const ShopPage: React.FC = () => {
                             setSelectedOccasions((prev) => prev.filter((i) => i !== occ.name));
                           }
                         }}
-                        className="rounded text-[#201355] focus:ring-[#FCE762]"
+                        className="rounded text-[#3B0764] focus:ring-[#FCE762]"
                       />
                       <span>{occ.name}</span>
                     </div>
@@ -477,14 +477,14 @@ export const ShopPage: React.FC = () => {
 
             {/* Fabric Filter */}
             <div className="space-y-2.5 pt-4 border-t border-[#FCE762]/20">
-              <h4 className="font-serif text-sm font-bold text-[#201355] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
                 Fabric Weaves
               </h4>
               <div className="space-y-1.5">
                 {availableFabrics.map((fabric) => (
                   <label
                     key={fabric}
-                    className="flex items-center gap-2 text-xs text-[#201355] hover:text-[#201355] cursor-pointer"
+                    className="flex items-center gap-2 text-xs text-[#3B0764] hover:text-[#3B0764] cursor-pointer"
                   >
                     <input
                       type="checkbox"
@@ -496,7 +496,7 @@ export const ShopPage: React.FC = () => {
                           setSelectedFabrics((prev) => prev.filter((i) => i !== fabric));
                         }
                       }}
-                      className="rounded text-[#201355] focus:ring-[#FCE762]"
+                      className="rounded text-[#3B0764] focus:ring-[#FCE762]"
                     />
                     <span>{fabric}</span>
                   </label>
@@ -506,7 +506,7 @@ export const ShopPage: React.FC = () => {
 
             {/* Color Swatches */}
             <div className="space-y-2.5 pt-4 border-t border-[#FCE762]/20">
-              <h4 className="font-serif text-sm font-bold text-[#201355] uppercase tracking-wider">
+              <h4 className="font-serif text-sm font-bold text-[#3B0764] uppercase tracking-wider">
                 Auspicious Palette
               </h4>
               <div className="grid grid-cols-5 gap-2">
@@ -524,7 +524,7 @@ export const ShopPage: React.FC = () => {
                       }}
                       className={`w-7 h-7 rounded-full border-2 transition-transform ${
                         isSelected
-                          ? "border-[#201355] scale-110 shadow-md ring-2 ring-[#FCE762]"
+                          ? "border-[#6D28D9] scale-110 shadow-md ring-2 ring-[#FCE762]"
                           : "border-black/20 hover:scale-105"
                       }`}
                       style={{ backgroundColor: color.hex }}
@@ -540,18 +540,18 @@ export const ShopPage: React.FC = () => {
           <main className="lg:col-span-3">
             {filteredProducts.length === 0 ? (
               <div className="bg-white p-12 rounded border border-[#FCE762]/30 text-center space-y-4">
-                <div className="w-16 h-16 rounded-full bg-[#FAF5DC] border border-[#FCE762] mx-auto flex items-center justify-center text-[#201355]">
+                <div className="w-16 h-16 rounded-full bg-[#FEF9C3] border border-[#FCE762] mx-auto flex items-center justify-center text-[#3B0764]">
                   <RotateCcw className="w-7 h-7" />
                 </div>
-                <h3 className="font-serif text-2xl font-bold text-[#201355]">
+                <h3 className="font-serif text-2xl font-bold text-[#3B0764]">
                   No matching sarees found
                 </h3>
-                <p className="text-xs text-[#201355]/70 max-w-sm mx-auto">
+                <p className="text-xs text-[#3B0764]/70 max-w-sm mx-auto">
                   Try widening your price range or clearing active filters to view our full collection of handloom heirlooms.
                 </p>
                 <button
                   onClick={resetFilters}
-                  className="bg-[#201355] hover:bg-[#4F4789] text-white text-xs uppercase font-semibold px-6 py-2.5 rounded border border-[#FCE762] transition-colors"
+                  className="bg-[#6D28D9] hover:bg-[#7C3AED] text-white text-xs uppercase font-semibold px-6 py-2.5 rounded border border-[#FCE762] transition-colors"
                 >
                   Reset All Filters
                 </button>
@@ -588,12 +588,12 @@ export const ShopPage: React.FC = () => {
             className="fixed inset-0 bg-black/60 backdrop-blur-sm"
             onClick={() => setMobileFilterOpen(false)}
           />
-          <div className="relative w-4/5 max-w-sm bg-[#FFFDED] h-full shadow-2xl flex flex-col z-10 p-5 overflow-y-auto">
+          <div className="relative w-4/5 max-w-sm bg-[#FFFDF7] h-full shadow-2xl flex flex-col z-10 p-5 overflow-y-auto">
             <div className="flex items-center justify-between pb-3 border-b border-[#FCE762]/30">
-              <h3 className="font-serif text-lg font-bold text-[#201355]">Filter Sarees</h3>
+              <h3 className="font-serif text-lg font-bold text-[#3B0764]">Filter Sarees</h3>
               <button
                 onClick={() => setMobileFilterOpen(false)}
-                className="p-1 hover:bg-[#FAF5DC] rounded"
+                className="p-1 hover:bg-[#FEF9C3] rounded"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -602,12 +602,12 @@ export const ShopPage: React.FC = () => {
             {/* Mobile Filter Controls */}
             <div className="space-y-6 pt-4 flex-1">
               {/* Silk Mark Toggle */}
-              <label className="flex items-center gap-2 cursor-pointer text-xs font-semibold text-[#201355]">
+              <label className="flex items-center gap-2 cursor-pointer text-xs font-semibold text-[#3B0764]">
                 <input
                   type="checkbox"
                   checked={silkMarkOnly}
                   onChange={(e) => setSilkMarkOnly(e.target.checked)}
-                  className="rounded text-[#201355]"
+                  className="rounded text-[#3B0764]"
                 />
                 <ShieldCheck className="w-4 h-4 text-[#FCE762]" />
                 <span>Silk Mark Certified Only</span>
@@ -616,8 +616,8 @@ export const ShopPage: React.FC = () => {
               {/* Price */}
               <div className="space-y-2">
                 <div className="flex justify-between text-xs">
-                  <span className="font-semibold text-[#201355]">Max Price</span>
-                  <span className="font-bold text-[#201355]">{formatPrice(maxPrice)}</span>
+                  <span className="font-semibold text-[#3B0764]">Max Price</span>
+                  <span className="font-bold text-[#3B0764]">{formatPrice(maxPrice)}</span>
                 </div>
                 <input
                   type="range"
@@ -632,12 +632,12 @@ export const ShopPage: React.FC = () => {
 
               {/* Categories */}
               <div>
-                <h4 className="font-serif text-sm font-bold text-[#201355] mb-2">Categories</h4>
+                <h4 className="font-serif text-sm font-bold text-[#3B0764] mb-2">Categories</h4>
                 <div className="space-y-1.5 max-h-48 overflow-y-auto">
                   {CATEGORIES_DATA.map((cat) => (
                     <label
                       key={cat.id}
-                      className="flex items-center justify-between text-xs text-[#201355]"
+                      className="flex items-center justify-between text-xs text-[#3B0764]"
                     >
                       <span>{cat.name}</span>
                       <input
@@ -650,7 +650,7 @@ export const ShopPage: React.FC = () => {
                             setSelectedCategories((prev) => prev.filter((i) => i !== cat.name));
                           }
                         }}
-                        className="rounded text-[#201355]"
+                        className="rounded text-[#3B0764]"
                       />
                     </label>
                   ))}
@@ -662,13 +662,13 @@ export const ShopPage: React.FC = () => {
             <div className="pt-4 border-t border-[#FCE762]/30 flex gap-2">
               <button
                 onClick={resetFilters}
-                className="flex-1 py-2.5 border border-[#FCE762] rounded text-xs font-semibold text-[#201355]"
+                className="flex-1 py-2.5 border border-[#FCE762] rounded text-xs font-semibold text-[#3B0764]"
               >
                 Reset
               </button>
               <button
                 onClick={() => setMobileFilterOpen(false)}
-                className="flex-1 py-2.5 bg-[#201355] text-white rounded text-xs font-semibold"
+                className="flex-1 py-2.5 bg-[#6D28D9] text-white rounded text-xs font-semibold"
               >
                 Apply ({filteredProducts.length})
               </button>
