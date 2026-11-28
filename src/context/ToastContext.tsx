@@ -45,26 +45,26 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
             key={toast.id}
             className={`pointer-events-auto transform transition-all duration-300 ease-out flex items-start gap-3 p-4 rounded-md shadow-2xl border ${
               toast.type === "success"
-                ? "bg-[#6B1724] text-[#FAF7F2] border-[#C5A059]"
+                ? "bg-[#201355] text-[#FFFDED] border-[#FCE762]"
                 : toast.type === "warning"
-                ? "bg-[#2A221E] text-[#FAF7F2] border-[#D47083]"
-                : "bg-[#26201D] text-[#FAF7F2] border-[#C5A059]"
+                ? "bg-[#201355] text-[#FFFDED] border-[#FFB17A]"
+                : "bg-[#201355] text-[#FFFDED] border-[#FCE762]"
             }`}
           >
-            <div className="mt-0.5 flex-shrink-0 text-[#C5A059]">
-              {toast.type === "success" && <CheckCircle2 className="w-5 h-5 text-[#C5A059]" />}
-              {toast.type === "warning" && <AlertCircle className="w-5 h-5 text-[#E6A5B0]" />}
-              {toast.type === "info" && <Info className="w-5 h-5 text-[#C5A059]" />}
+            <div className="mt-0.5 flex-shrink-0 text-[#FCE762]">
+              {toast.type === "success" && <CheckCircle2 className="w-5 h-5 text-[#FCE762]" />}
+              {toast.type === "warning" && <AlertCircle className="w-5 h-5 text-[#FFB17A]" />}
+              {toast.type === "info" && <Info className="w-5 h-5 text-[#FCE762]" />}
             </div>
             <div className="flex-1">
               <p className="text-sm font-medium tracking-wide">{toast.message}</p>
               {toast.subtitle && (
-                <p className="text-xs text-[#FAF7F2]/80 mt-0.5">{toast.subtitle}</p>
+                <p className="text-xs text-[#FFFDED]/80 mt-0.5">{toast.subtitle}</p>
               )}
             </div>
             <button
               onClick={() => removeToast(toast.id)}
-              className="text-[#FAF7F2]/60 hover:text-[#FAF7F2] transition-colors"
+              className="text-[#FFFDED]/60 hover:text-[#FFFDED] transition-colors"
               aria-label="Close"
             >
               <X className="w-4 h-4" />

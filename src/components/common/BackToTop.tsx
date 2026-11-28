@@ -21,7 +21,7 @@ export const BackToTop: React.FC = () => {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#6B1724] hover:bg-[#821F35] text-[#C5A059] border border-[#C5A059] shadow-2xl transition-all duration-300 hover:scale-110 focus:outline-none"
+      className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#201355] hover:bg-[#4F4789] text-[#FCE762] border border-[#FCE762] shadow-2xl transition-all duration-300 hover:scale-110 focus:outline-none"
       aria-label="Back to top"
       title="Back to top"
     >

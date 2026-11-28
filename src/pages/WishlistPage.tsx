@@ -28,24 +28,24 @@ export const WishlistPage: React.FC = () => {
   if (wishlist.length === 0) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-24 text-center space-y-6">
-        <div className="w-20 h-20 rounded-full bg-[#F4ECE0] border-2 border-[#C5A059] mx-auto flex items-center justify-center text-[#6B1724]">
+        <div className="w-20 h-20 rounded-full bg-[#FAF5DC] border-2 border-[#FCE762] mx-auto flex items-center justify-center text-[#201355]">
           <Heart className="w-10 h-10" />
         </div>
         <div className="space-y-2">
-          <h2 className="font-serif text-3xl font-bold text-[#6B1724]">
+          <h2 className="font-serif text-3xl font-bold text-[#201355]">
             Your Wishlist is Empty
           </h2>
-          <p className="text-sm text-[#2A221E]/70 max-w-md mx-auto font-light leading-relaxed">
+          <p className="text-sm text-[#201355]/70 max-w-md mx-auto font-light leading-relaxed">
             Preserve your cherished weaves for upcoming muhurthams, family weddings, and festive seasons by clicking the heart icon on any saree.
           </p>
         </div>
         <div>
           <Link
             to="/shop"
-            className="inline-flex items-center gap-2 bg-[#6B1724] hover:bg-[#821F35] text-[#FAF7F2] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#C5A059] shadow-lg transition-colors"
+            className="inline-flex items-center gap-2 bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] shadow-lg transition-colors"
           >
             <span>Discover Heirlooms</span>
-            <ArrowRight className="w-4 h-4 text-[#C5A059]" />
+            <ArrowRight className="w-4 h-4 text-[#FCE762]" />
           </Link>
         </div>
       </div>
@@ -53,15 +53,15 @@ export const WishlistPage: React.FC = () => {
   }
 
   return (
-    <div className="bg-[#FAF7F2] min-h-screen pb-24">
+    <div className="bg-[#FFFDED] min-h-screen pb-24">
       {/* Page Header */}
-      <div className="bg-[#F4ECE0] border-b border-[#C5A059]/30 py-10 px-4 sm:px-6 lg:px-8">
+      <div className="bg-[#FAF5DC] border-b border-[#FCE762]/30 py-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#6B1724]">
+            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#201355]">
               My Saved Heirlooms ({wishlist.length})
             </h1>
-            <p className="text-xs text-[#2A221E]/70 mt-1">
+            <p className="text-xs text-[#201355]/70 mt-1">
               Your personal curation of handwoven pure silk sarees.
             </p>
           </div>
@@ -69,14 +69,14 @@ export const WishlistPage: React.FC = () => {
           <div className="flex items-center gap-3">
             <button
               onClick={handleMoveAllToBag}
-              className="inline-flex items-center gap-2 bg-[#6B1724] hover:bg-[#821F35] text-white px-5 py-2.5 rounded text-xs font-bold uppercase tracking-wider border border-[#C5A059] shadow transition-colors"
+              className="inline-flex items-center gap-2 bg-[#201355] hover:bg-[#4F4789] text-white px-5 py-2.5 rounded text-xs font-bold uppercase tracking-wider border border-[#FCE762] shadow transition-colors"
             >
-              <ShoppingBag className="w-4 h-4 text-[#C5A059]" />
+              <ShoppingBag className="w-4 h-4 text-[#FCE762]" />
               <span>Move All to Bag</span>
             </button>
             <button
               onClick={clearWishlist}
-              className="text-xs text-[#6B1724] hover:underline font-semibold"
+              className="text-xs text-[#201355] hover:underline font-semibold"
             >
               Clear All
             </button>
@@ -90,10 +90,10 @@ export const WishlistPage: React.FC = () => {
           {wishlist.map(({ product }) => (
             <div
               key={product.id}
-              className="bg-white rounded border border-[#C5A059]/30 hover:border-[#6B1724] transition-all shadow-sm hover:shadow-lg flex flex-col overflow-hidden relative group"
+              className="bg-white rounded border border-[#FCE762]/30 hover:border-[#201355] transition-all shadow-sm hover:shadow-lg flex flex-col overflow-hidden relative group"
             >
               {/* Image */}
-              <div className="aspect-[3/4] relative bg-[#F4ECE0] overflow-hidden">
+              <div className="aspect-[3/4] relative bg-[#FAF5DC] overflow-hidden">
                 <Link to={`/product/${product.id}`} className="block w-full h-full">
                   <img
                     src={product.images[0]}
@@ -104,14 +104,14 @@ export const WishlistPage: React.FC = () => {
 
                 <button
                   onClick={() => removeFromWishlist(product.id)}
-                  className="absolute top-2.5 right-2.5 p-1.5 rounded-full bg-white/90 hover:bg-white text-[#6B1724] shadow"
+                  className="absolute top-2.5 right-2.5 p-1.5 rounded-full bg-white/90 hover:bg-white text-[#201355] shadow"
                   title="Remove from wishlist"
                 >
                   <Trash2 className="w-4 h-4" />
                 </button>
 
                 {product.silkMarkCertified && (
-                  <span className="absolute top-2.5 left-2.5 bg-[#6B1724] text-white text-[10px] font-semibold px-2 py-0.5 rounded shadow">
+                  <span className="absolute top-2.5 left-2.5 bg-[#201355] text-white text-[10px] font-semibold px-2 py-0.5 rounded shadow">
                     Silk Mark
                   </span>
                 )}
@@ -120,35 +120,35 @@ export const WishlistPage: React.FC = () => {
               {/* Details */}
               <div className="p-4 flex-1 flex flex-col justify-between">
                 <div>
-                  <p className="text-[10px] uppercase font-bold text-[#6B1724] tracking-wider mb-0.5">
+                  <p className="text-[10px] uppercase font-bold text-[#201355] tracking-wider mb-0.5">
                     {product.category}
                   </p>
                   <Link
                     to={`/product/${product.id}`}
-                    className="font-serif text-sm font-bold text-[#2A221E] hover:text-[#6B1724] line-clamp-1"
+                    className="font-serif text-sm font-bold text-[#201355] hover:text-[#201355] line-clamp-1"
                   >
                     {product.name}
                   </Link>
-                  <p className="text-xs text-[#2A221E]/60 line-clamp-1 mt-0.5">
+                  <p className="text-xs text-[#201355]/60 line-clamp-1 mt-0.5">
                     {product.fabric}
                   </p>
                 </div>
 
-                <div className="mt-3 pt-2 border-t border-[#C5A059]/20 space-y-2">
+                <div className="mt-3 pt-2 border-t border-[#FCE762]/20 space-y-2">
                   <div className="flex items-baseline justify-between">
-                    <span className="font-serif text-base font-bold text-[#6B1724]">
+                    <span className="font-serif text-base font-bold text-[#201355]">
                       {formatPrice(product.price)}
                     </span>
-                    <span className="text-xs text-[#2A221E]/60">
+                    <span className="text-xs text-[#201355]/60">
                       ★ {product.rating}
                     </span>
                   </div>
 
                   <button
                     onClick={() => moveToCart(product)}
-                    className="w-full bg-[#6B1724] hover:bg-[#821F35] text-white py-2 rounded text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-1.5 border border-[#C5A059] transition-colors"
+                    className="w-full bg-[#201355] hover:bg-[#4F4789] text-white py-2 rounded text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-1.5 border border-[#FCE762] transition-colors"
                   >
-                    <ShoppingBag className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <ShoppingBag className="w-3.5 h-3.5 text-[#FCE762]" />
                     <span>Move to Bag</span>
                   </button>
                 </div>

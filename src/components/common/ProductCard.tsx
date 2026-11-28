@@ -23,12 +23,12 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
 
   return (
     <div
-      className="group bg-[#FAF7F2] rounded-sm border border-[#C5A059]/20 hover:border-[#C5A059] transition-all duration-300 flex flex-col overflow-hidden hover:shadow-xl relative"
+      className="group bg-[#FFFDED] rounded-sm border border-[#FCE762]/20 hover:border-[#FCE762] transition-all duration-300 flex flex-col overflow-hidden hover:shadow-xl relative"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* Image Container with Hover Swap & Badges */}
-      <div className="relative aspect-[3/4] overflow-hidden bg-[#F4ECE0]">
+      <div className="relative aspect-[3/4] overflow-hidden bg-[#FAF5DC]">
         <Link to={`/product/${product.id}`} className="block w-full h-full">
           <img
             src={isHovered ? hoverImage : primaryImage}
@@ -41,20 +41,20 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
         {/* Top Badges */}
         <div className="absolute top-2.5 left-2.5 flex flex-col gap-1.5 z-10 pointer-events-none">
           {product.silkMarkCertified && (
-            <span className="inline-flex items-center gap-1 bg-[#6B1724] text-[#FAF7F2] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wider shadow">
-              <ShieldCheck className="w-3 h-3 text-[#C5A059]" />
+            <span className="inline-flex items-center gap-1 bg-[#201355] text-[#FFFDED] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wider shadow">
+              <ShieldCheck className="w-3 h-3 text-[#FCE762]" />
               SILK MARK
             </span>
           )}
 
           {product.discountPercentage && product.discountPercentage > 0 && (
-            <span className="inline-flex items-center bg-[#C5A059] text-[#2A221E] text-[10px] font-bold px-2 py-0.5 rounded tracking-wide shadow">
+            <span className="inline-flex items-center bg-[#FFB17A] text-[#201355] text-[10px] font-bold px-2 py-0.5 rounded tracking-wide shadow">
               {product.discountPercentage}% OFF
             </span>
           )}
 
           {product.stockCount <= 2 && product.inStock && (
-            <span className="inline-flex items-center bg-[#8B2635] text-[#FAF7F2] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wide shadow">
+            <span className="inline-flex items-center bg-[#4F4789] text-[#FFFDED] text-[10px] font-semibold px-2 py-0.5 rounded tracking-wide shadow">
               Only {product.stockCount} left
             </span>
           )}
@@ -68,13 +68,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
           }}
           className={`absolute top-2.5 right-2.5 p-2 rounded-full backdrop-blur-md transition-all duration-200 z-10 shadow ${
             isLiked
-              ? "bg-[#6B1724] text-[#FAF7F2]"
-              : "bg-white/80 hover:bg-white text-[#2A221E] hover:text-[#6B1724]"
+              ? "bg-[#201355] text-[#FFFDED]"
+              : "bg-white/80 hover:bg-white text-[#201355] hover:text-[#201355]"
           }`}
           aria-label={isLiked ? "Remove from wishlist" : "Add to wishlist"}
           title={isLiked ? "Remove from wishlist" : "Save to wishlist"}
         >
-          <Heart className={`w-4 h-4 ${isLiked ? "fill-current text-[#C5A059]" : ""}`} />
+          <Heart className={`w-4 h-4 ${isLiked ? "fill-current text-[#FCE762]" : ""}`} />
         </button>
 
         {/* Bottom Quick Actions (Reveals on Hover) */}
@@ -86,18 +86,18 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
           {onQuickView && (
             <button
               onClick={() => onQuickView(product)}
-              className="flex-1 bg-white/95 hover:bg-white text-[#2A221E] hover:text-[#6B1724] text-xs font-semibold py-2 px-3 rounded shadow flex items-center justify-center gap-1.5 border border-[#C5A059]/40 transition-colors"
+              className="flex-1 bg-white/95 hover:bg-white text-[#201355] hover:text-[#201355] text-xs font-semibold py-2 px-3 rounded shadow flex items-center justify-center gap-1.5 border border-[#FCE762]/40 transition-colors"
             >
-              <Eye className="w-3.5 h-3.5 text-[#C5A059]" />
+              <Eye className="w-3.5 h-3.5 text-[#FCE762]" />
               <span>Quick View</span>
             </button>
           )}
 
           <button
             onClick={() => addToCart(product, 1)}
-            className="flex-1 bg-[#6B1724] hover:bg-[#821F35] text-[#FAF7F2] text-xs font-semibold py-2 px-3 rounded shadow flex items-center justify-center gap-1.5 transition-colors border border-[#C5A059]"
+            className="flex-1 bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] text-xs font-semibold py-2 px-3 rounded shadow flex items-center justify-center gap-1.5 transition-colors border border-[#FCE762]"
           >
-            <ShoppingBag className="w-3.5 h-3.5 text-[#C5A059]" />
+            <ShoppingBag className="w-3.5 h-3.5 text-[#FCE762]" />
             <span>Add to Bag</span>
           </button>
         </div>
@@ -107,44 +107,44 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
       <div className="p-4 flex-1 flex flex-col justify-between">
         <div>
           {/* Category & Origin */}
-          <div className="flex items-center justify-between text-[11px] text-[#6B1724] font-medium tracking-wider uppercase mb-1">
+          <div className="flex items-center justify-between text-[11px] text-[#201355] font-medium tracking-wider uppercase mb-1">
             <span>{product.category}</span>
-            <span className="text-[#C5A059] font-normal text-[10px]">{product.loomOrigin}</span>
+            <span className="text-[#FCE762] font-normal text-[10px]">{product.loomOrigin}</span>
           </div>
 
           {/* Product Name */}
           <Link
             to={`/product/${product.id}`}
-            className="font-serif text-base font-semibold text-[#2A221E] hover:text-[#6B1724] transition-colors line-clamp-1"
+            className="font-serif text-base font-semibold text-[#201355] hover:text-[#201355] transition-colors line-clamp-1"
             title={product.name}
           >
             {product.name}
           </Link>
 
           {/* Subtitle / Fabric info */}
-          <p className="text-xs text-[#2A221E]/70 line-clamp-1 mt-0.5">
+          <p className="text-xs text-[#201355]/70 line-clamp-1 mt-0.5">
             {product.subtitle}
           </p>
         </div>
 
         {/* Pricing & Ratings */}
-        <div className="mt-3 pt-2.5 border-t border-[#C5A059]/20 flex items-center justify-between">
+        <div className="mt-3 pt-2.5 border-t border-[#FCE762]/20 flex items-center justify-between">
           <div className="flex items-baseline gap-2">
-            <span className="font-serif text-lg font-bold text-[#6B1724]">
+            <span className="font-serif text-lg font-bold text-[#201355]">
               {formatPrice(product.price)}
             </span>
             {product.originalPrice > product.price && (
-              <span className="text-xs text-[#2A221E]/50 line-through">
+              <span className="text-xs text-[#201355]/50 line-through">
                 {formatPrice(product.originalPrice)}
               </span>
             )}
           </div>
 
           {/* Rating */}
-          <div className="flex items-center gap-1 text-xs text-[#2A221E]/80">
-            <Star className="w-3.5 h-3.5 fill-[#C5A059] text-[#C5A059]" />
+          <div className="flex items-center gap-1 text-xs text-[#201355]/80">
+            <Star className="w-3.5 h-3.5 fill-[#FCE762] text-[#FCE762]" />
             <span className="font-semibold">{product.rating}</span>
-            <span className="text-[10px] text-[#2A221E]/50">({product.reviewCount})</span>
+            <span className="text-[10px] text-[#201355]/50">({product.reviewCount})</span>
           </div>
         </div>
       </div>

@@ -8,43 +8,43 @@ export default {
     extend: {
       colors: {
         maroon: {
-          50: '#FDF3F4',
-          100: '#F9E4E7',
+          50: '#F5F4FA',
+          100: '#E8E6F4',
           200: '#F2CBD1',
-          300: '#E6A5B0',
-          400: '#D47083',
-          500: '#BF435D',
-          600: '#9F2B45',
-          700: '#821F35',
-          800: '#6B1724', // signature deep royal maroon
-          900: '#4F0E19',
-          950: '#2E060D',
+          300: '#FFB17A',
+          400: '#FFB17A',
+          500: '#4F4789',
+          600: '#4F4789',
+          700: '#4F4789',
+          800: '#201355', // signature deep royal maroon
+          900: '#201355',
+          950: '#150B3B',
         },
         gold: {
-          50: '#FCF9F0',
+          50: '#FFFDED',
           100: '#F7F0DC',
           200: '#EEE0B9',
-          300: '#E3CC8F',
-          400: '#D6B564',
-          500: '#C5A059', // signature antique gold
-          600: '#A98342',
+          300: '#FFB17A',
+          400: '#FCE762',
+          500: '#FCE762', // signature antique gold
+          600: '#EBCB28',
           700: '#876433',
           800: '#6B4D2B',
           900: '#553E24',
         },
         ivory: {
           50: '#FFFEFC',
-          100: '#FAF7F2', // signature warm ivory background
-          200: '#F4ECE0',
-          300: '#EAE0D0',
+          100: '#FFFDED', // signature warm ivory background
+          200: '#FAF5DC',
+          300: '#FAF5DC',
           400: '#D8C9B4',
           500: '#C3B097',
         },
         charcoal: {
           700: '#3D3430',
-          800: '#2A221E',
-          900: '#1A1412',
-          950: '#110D0B',
+          800: '#201355',
+          900: '#201355',
+          950: '#150B3B',
         }
       },
       fontFamily: {
@@ -53,9 +53,9 @@ export default {
         sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
       },
       backgroundImage: {
-        'gold-shimmer': 'linear-gradient(135deg, #E3CC8F 0%, #C5A059 50%, #9E7D37 100%)',
-        'maroon-silk': 'linear-gradient(145deg, #821F35 0%, #6B1724 60%, #4F0E19 100%)',
-        'ivory-gradient': 'linear-gradient(180deg, #FAF7F2 0%, #F4ECE0 100%)',
+        'gold-shimmer': 'linear-gradient(135deg, #FFB17A 0%, #FCE762 50%, #9E7D37 100%)',
+        'maroon-silk': 'linear-gradient(145deg, #4F4789 0%, #201355 60%, #201355 100%)',
+        'ivory-gradient': 'linear-gradient(180deg, #FFFDED 0%, #FAF5DC 100%)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-out forwards',

@@ -28,21 +28,21 @@ export const NewArrivals: React.FC<NewArrivalsProps> = ({ onQuickView }) => {
       : newProducts.filter((p) => p.category === activeTab).slice(0, 8);
 
   return (
-    <section className="py-20 bg-[#FAF7F2] border-b border-[#C5A059]/20">
+    <section className="py-20 bg-[#FFFDED] border-b border-[#FCE762]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#C5A059] flex items-center justify-center gap-2">
-            <span>✦</span>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789] flex items-center justify-center gap-2">
+            <span className="text-[#FFB17A]">✦</span>
             <span>Fresh Off The Pit Looms</span>
-            <span>✦</span>
+            <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#6B1724]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#201355]">
             New Arrivals
           </h2>
-          <div className="w-16 h-0.5 bg-[#C5A059] mx-auto" />
-          <p className="text-sm text-[#2A221E]/75 leading-relaxed font-light">
+          <div className="w-16 h-0.5 bg-[#FFB17A] mx-auto" />
+          <p className="text-sm text-[#201355]/75 leading-relaxed font-light">
             Our latest repertoire of heirloom sarees, freshly certified with authentic Silk Mark verification and hand-inspected zari luster.
           </p>
         </div>
@@ -55,8 +55,8 @@ export const NewArrivals: React.FC<NewArrivalsProps> = ({ onQuickView }) => {
               onClick={() => setActiveTab(tab.category)}
               className={`text-xs uppercase tracking-wider font-semibold px-4 py-2 rounded transition-all duration-200 ${
                 activeTab === tab.category
-                  ? "bg-[#6B1724] text-[#FAF7F2] border border-[#C5A059] shadow"
-                  : "bg-white text-[#2A221E] border border-[#C5A059]/30 hover:border-[#6B1724] hover:text-[#6B1724]"
+                  ? "bg-[#201355] text-[#FFFDED] border border-[#FCE762] shadow"
+                  : "bg-white text-[#201355] border border-[#FCE762]/30 hover:border-[#201355] hover:text-[#201355]"
               }`}
             >
               {tab.label}
@@ -79,10 +79,10 @@ export const NewArrivals: React.FC<NewArrivalsProps> = ({ onQuickView }) => {
         <div className="mt-12 text-center">
           <Link
             to="/shop?sort=newest"
-            className="inline-flex items-center justify-center gap-2 bg-[#6B1724] hover:bg-[#821F35] text-[#FAF7F2] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#C5A059] shadow hover:shadow-lg transition-all"
+            className="inline-flex items-center justify-center gap-2 bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] px-8 py-3.5 rounded font-semibold text-xs uppercase tracking-widest border border-[#FCE762] shadow hover:shadow-lg transition-all"
           >
             <span>View All New Arrivals</span>
-            <ArrowRight className="w-4 h-4 text-[#C5A059]" />
+            <ArrowRight className="w-4 h-4 text-[#FCE762]" />
           </Link>
         </div>
       </div>

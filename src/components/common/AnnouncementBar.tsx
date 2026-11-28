@@ -24,10 +24,10 @@ export const AnnouncementBar: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#4F0E19] text-[#FAF7F2] text-xs py-2 px-4 border-b border-[#C5A059]/30 relative z-40 transition-colors">
+    <div className="bg-[#201355] text-[#FFFDED] text-xs py-2 px-4 border-b border-[#FCE762]/30 relative z-40 transition-colors">
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
         {/* Left: Silk Mark Assurance Pill */}
-        <div className="hidden lg:flex items-center gap-1.5 text-[#C5A059] font-medium tracking-wider">
+        <div className="hidden lg:flex items-center gap-1.5 text-[#FCE762] font-medium tracking-wider">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>SILK MARK CERTIFIED HEIRLOOMS</span>
         </div>
@@ -36,7 +36,7 @@ export const AnnouncementBar: React.FC = () => {
         <div className="flex-1 flex items-center justify-center gap-2 overflow-hidden">
           <button
             onClick={handlePrev}
-            className="p-1 hover:text-[#C5A059] transition-colors focus:outline-none"
+            className="p-1 hover:text-[#FCE762] transition-colors focus:outline-none"
             aria-label="Previous announcement"
           >
             <ChevronLeft className="w-3.5 h-3.5" />
@@ -48,7 +48,7 @@ export const AnnouncementBar: React.FC = () => {
 
           <button
             onClick={handleNext}
-            className="p-1 hover:text-[#C5A059] transition-colors focus:outline-none"
+            className="p-1 hover:text-[#FCE762] transition-colors focus:outline-none"
             aria-label="Next announcement"
           >
             <ChevronRight className="w-3.5 h-3.5" />
@@ -57,15 +57,15 @@ export const AnnouncementBar: React.FC = () => {
 
         {/* Right: Currency Selector */}
         <div className="flex items-center gap-2">
-          <Globe className="w-3.5 h-3.5 text-[#C5A059]" />
+          <Globe className="w-3.5 h-3.5 text-[#FCE762]" />
           <select
             value={currentCurrency.code}
             onChange={(e) => setCurrencyByCode(e.target.value)}
-            className="bg-transparent text-[#FAF7F2] text-xs border border-[#C5A059]/40 rounded px-1.5 py-0.5 focus:outline-none focus:border-[#C5A059] cursor-pointer"
+            className="bg-transparent text-[#FFFDED] text-xs border border-[#FCE762]/40 rounded px-1.5 py-0.5 focus:outline-none focus:border-[#FCE762] cursor-pointer"
             aria-label="Select Currency"
           >
             {currencies.map((curr) => (
-              <option key={curr.code} value={curr.code} className="bg-[#4F0E19] text-white">
+              <option key={curr.code} value={curr.code} className="bg-[#201355] text-white">
                 {curr.code} ({curr.symbol})
               </option>
             ))}

@@ -61,17 +61,17 @@ export const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#FAF7F2] min-h-screen pb-24 text-[#2A221E]">
+    <div className="bg-[#FFFDED] min-h-screen pb-24 text-[#201355]">
       {/* Page Header */}
-      <div className="bg-[#F4ECE0] border-b border-[#C5A059]/30 py-12 px-4 sm:px-6 lg:px-8">
+      <div className="bg-[#FAF5DC] border-b border-[#FCE762]/30 py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#C5A059]">
-            ✦ Private Concierge & Showrooms ✦
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789]">
+            <span className="text-[#FFB17A]">✦</span> Private Concierge & Showrooms <span className="text-[#FFB17A]">✦</span>
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#6B1724]">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#201355]">
             Boutique Locations & Stylist Concierge
           </h1>
-          <p className="text-sm text-[#2A221E]/75 max-w-xl mx-auto font-light leading-relaxed">
+          <p className="text-sm text-[#201355]/75 max-w-xl mx-auto font-light leading-relaxed">
             Experience our pure handloom collections in person with private bridal suite appointments, or connect directly with our styling specialists.
           </p>
         </div>
@@ -84,23 +84,23 @@ export const ContactPage: React.FC = () => {
           {BRAND_CONFIG.contact.boutiques.map((b) => (
             <div
               key={b.city}
-              className="bg-white p-6 rounded border border-[#C5A059]/40 shadow-sm space-y-3"
+              className="bg-white p-6 rounded border border-[#FCE762]/40 shadow-sm space-y-3"
             >
               <div className="flex items-center justify-between">
-                <h3 className="font-serif text-xl font-bold text-[#6B1724]">{b.city} Atelier</h3>
-                <span className="text-[10px] bg-[#6B1724]/10 text-[#6B1724] px-2 py-0.5 rounded font-bold uppercase">
+                <h3 className="font-serif text-xl font-bold text-[#201355]">{b.city} Atelier</h3>
+                <span className="text-[10px] bg-[#201355]/10 text-[#201355] px-2 py-0.5 rounded font-bold uppercase">
                   Flagship
                 </span>
               </div>
-              <p className="flex items-start gap-2 text-xs text-[#2A221E]/80">
-                <MapPin className="w-4 h-4 text-[#C5A059] flex-shrink-0 mt-0.5" />
+              <p className="flex items-start gap-2 text-xs text-[#201355]/80">
+                <MapPin className="w-4 h-4 text-[#FCE762] flex-shrink-0 mt-0.5" />
                 <span>{b.area}</span>
               </p>
-              <p className="flex items-center gap-2 text-xs text-[#2A221E]/80">
-                <Phone className="w-4 h-4 text-[#C5A059] flex-shrink-0" />
+              <p className="flex items-center gap-2 text-xs text-[#201355]/80">
+                <Phone className="w-4 h-4 text-[#FCE762] flex-shrink-0" />
                 <span>{b.phone}</span>
               </p>
-              <div className="pt-2 border-t border-[#C5A059]/20 text-[11px] text-[#C5A059] font-medium">
+              <div className="pt-2 border-t border-[#FCE762]/20 text-[11px] text-[#FCE762] font-medium">
                 Private Valet & VIP Bridal Suite Available
               </div>
             </div>
@@ -111,15 +111,15 @@ export const ContactPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           
           {/* Left: Book Bridal Appointment Form */}
-          <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded border border-[#C5A059]/40 shadow-md space-y-6">
-            <div className="space-y-1 border-b border-[#C5A059]/25 pb-4">
-              <span className="text-xs uppercase font-bold text-[#C5A059] tracking-wider">
+          <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded border border-[#FCE762]/40 shadow-md space-y-6">
+            <div className="space-y-1 border-b border-[#FCE762]/25 pb-4">
+              <span className="text-xs uppercase font-bold text-[#FCE762] tracking-wider">
                 Personalized Service
               </span>
-              <h2 className="font-serif text-2xl font-bold text-[#6B1724]">
+              <h2 className="font-serif text-2xl font-bold text-[#201355]">
                 Book a Private Bridal Consultation
               </h2>
-              <p className="text-xs text-[#2A221E]/70 font-light">
+              <p className="text-xs text-[#201355]/70 font-light">
                 Our master drapers and color consultants will prepare exclusive loom pieces aligned with your wedding dates.
               </p>
             </div>
@@ -134,7 +134,7 @@ export const ContactPage: React.FC = () => {
                     value={appointment.name}
                     onChange={(e) => setAppointment({ ...appointment, name: e.target.value })}
                     placeholder="e.g. Priyamvada S"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                    className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                   />
                 </div>
 
@@ -146,7 +146,7 @@ export const ContactPage: React.FC = () => {
                     value={appointment.phone}
                     onChange={(e) => setAppointment({ ...appointment, phone: e.target.value })}
                     placeholder="+91 98400 12345"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                    className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                   />
                 </div>
 
@@ -155,7 +155,7 @@ export const ContactPage: React.FC = () => {
                   <select
                     value={appointment.boutique}
                     onChange={(e) => setAppointment({ ...appointment, boutique: e.target.value })}
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                    className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                   >
                     <option value="Chennai Flagship (Poes Garden)">Chennai Flagship (Poes Garden)</option>
                     <option value="Bengaluru Atelier (Indiranagar)">Bengaluru Atelier (Indiranagar)</option>
@@ -171,7 +171,7 @@ export const ContactPage: React.FC = () => {
                     required
                     value={appointment.date}
                     onChange={(e) => setAppointment({ ...appointment, date: e.target.value })}
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                    className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                   />
                 </div>
               </div>
@@ -183,7 +183,7 @@ export const ContactPage: React.FC = () => {
                   value={appointment.occasion}
                   onChange={(e) => setAppointment({ ...appointment, occasion: e.target.value })}
                   placeholder="e.g. Wedding Muhurtham Kanjivaram, Reception Banarasi..."
-                  className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                  className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                 />
               </div>
 
@@ -194,13 +194,13 @@ export const ContactPage: React.FC = () => {
                   value={appointment.notes}
                   onChange={(e) => setAppointment({ ...appointment, notes: e.target.value })}
                   placeholder="Color preferences, budget, or family members attending..."
-                  className="w-full p-2.5 bg-[#FAF7F2] border border-[#C5A059]/50 rounded"
+                  className="w-full p-2.5 bg-[#FFFDED] border border-[#FCE762]/50 rounded"
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full bg-[#6B1724] hover:bg-[#821F35] text-white py-3.5 rounded font-bold uppercase tracking-widest text-xs border border-[#C5A059] shadow-lg transition-colors"
+                className="w-full bg-[#201355] hover:bg-[#4F4789] text-white py-3.5 rounded font-bold uppercase tracking-widest text-xs border border-[#FCE762] shadow-lg transition-colors"
               >
                 Confirm Appointment Request
               </button>
@@ -209,26 +209,26 @@ export const ContactPage: React.FC = () => {
 
           {/* Right: Contact Information & Hours */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white p-6 sm:p-8 rounded border border-[#C5A059]/40 shadow-sm space-y-4">
-              <h3 className="font-serif text-xl font-bold text-[#6B1724] border-b border-[#C5A059]/20 pb-3">
+            <div className="bg-white p-6 sm:p-8 rounded border border-[#FCE762]/40 shadow-sm space-y-4">
+              <h3 className="font-serif text-xl font-bold text-[#201355] border-b border-[#FCE762]/20 pb-3">
                 Concierge Contact Details
               </h3>
 
-              <div className="space-y-3.5 text-xs text-[#2A221E]/80">
+              <div className="space-y-3.5 text-xs text-[#201355]/80">
                 <p className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#C5A059]" />
+                  <Phone className="w-4 h-4 text-[#FCE762]" />
                   <span>Phone: {BRAND_CONFIG.contact.phone}</span>
                 </p>
                 <p className="flex items-center gap-2.5">
-                  <Mail className="w-4 h-4 text-[#C5A059]" />
+                  <Mail className="w-4 h-4 text-[#FCE762]" />
                   <span>Email: {BRAND_CONFIG.contact.email}</span>
                 </p>
                 <p className="flex items-center gap-2.5">
-                  <Clock className="w-4 h-4 text-[#C5A059]" />
+                  <Clock className="w-4 h-4 text-[#FCE762]" />
                   <span>Hours: {BRAND_CONFIG.contact.supportHours}</span>
                 </p>
                 <p className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-[#C5A059] flex-shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#FCE762] flex-shrink-0 mt-0.5" />
                   <span>Flagship Address: {BRAND_CONFIG.contact.flagshipAddress}</span>
                 </p>
               </div>
@@ -248,8 +248,8 @@ export const ContactPage: React.FC = () => {
             </div>
 
             {/* Quick Enquiry Card */}
-            <div className="bg-[#F4ECE0] p-6 rounded border border-[#C5A059]/30 space-y-3">
-              <h4 className="font-serif text-base font-bold text-[#6B1724]">
+            <div className="bg-[#FAF5DC] p-6 rounded border border-[#FCE762]/30 space-y-3">
+              <h4 className="font-serif text-base font-bold text-[#201355]">
                 Quick General Enquiry
               </h4>
               <form onSubmit={handleSendEnquiry} className="space-y-2 text-xs">
@@ -259,7 +259,7 @@ export const ContactPage: React.FC = () => {
                   placeholder="Your Name"
                   value={enquiry.name}
                   onChange={(e) => setEnquiry({ ...enquiry, name: e.target.value })}
-                  className="w-full p-2 bg-white border border-[#C5A059]/40 rounded"
+                  className="w-full p-2 bg-white border border-[#FCE762]/40 rounded"
                 />
                 <input
                   type="email"
@@ -267,7 +267,7 @@ export const ContactPage: React.FC = () => {
                   placeholder="Your Email Address"
                   value={enquiry.email}
                   onChange={(e) => setEnquiry({ ...enquiry, email: e.target.value })}
-                  className="w-full p-2 bg-white border border-[#C5A059]/40 rounded"
+                  className="w-full p-2 bg-white border border-[#FCE762]/40 rounded"
                 />
                 <textarea
                   rows={2}
@@ -275,11 +275,11 @@ export const ContactPage: React.FC = () => {
                   placeholder="How can we assist you?"
                   value={enquiry.message}
                   onChange={(e) => setEnquiry({ ...enquiry, message: e.target.value })}
-                  className="w-full p-2 bg-white border border-[#C5A059]/40 rounded"
+                  className="w-full p-2 bg-white border border-[#FCE762]/40 rounded"
                 />
                 <button
                   type="submit"
-                  className="w-full bg-[#6B1724] text-white py-2 rounded font-semibold uppercase text-[11px]"
+                  className="w-full bg-[#201355] text-white py-2 rounded font-semibold uppercase text-[11px]"
                 >
                   Send Message
                 </button>

@@ -75,13 +75,13 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-[#FAF7F2]/95 backdrop-blur-md animate-fade-in">
+    <div className="fixed inset-0 z-50 flex flex-col bg-[#FFFDED]/95 backdrop-blur-md animate-fade-in">
       {/* Top Bar with Search Input */}
       <div className="max-w-4xl w-full mx-auto px-4 pt-8 pb-4">
         <div className="flex justify-end mb-2">
           <button
             onClick={onClose}
-            className="p-2 text-[#2A221E] hover:text-[#6B1724] hover:bg-[#F4ECE0] rounded-full transition-colors flex items-center gap-1 text-xs uppercase font-medium tracking-wider"
+            className="p-2 text-[#201355] hover:text-[#201355] hover:bg-[#FAF5DC] rounded-full transition-colors flex items-center gap-1 text-xs uppercase font-medium tracking-wider"
           >
             <span>Close (ESC)</span>
             <X className="w-5 h-5" />
@@ -89,37 +89,37 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
         </div>
 
         <form onSubmit={handleSearchSubmit} className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-6 h-6 text-[#C5A059]" />
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-6 h-6 text-[#FCE762]" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by weave, fabric, color, or motif (e.g., Kanjivaram, Emerald Green, Brocade)..."
-            className="w-full pl-14 pr-24 py-4 text-base sm:text-lg bg-white border-2 border-[#C5A059] rounded-sm focus:outline-none focus:ring-2 focus:ring-[#6B1724] text-[#2A221E] placeholder-[#2A221E]/40 shadow-lg"
+            className="w-full pl-14 pr-24 py-4 text-base sm:text-lg bg-white border-2 border-[#FCE762] rounded-sm focus:outline-none focus:ring-2 focus:ring-[#201355] text-[#201355] placeholder-[#201355]/40 shadow-lg"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="absolute right-14 top-1/2 -translate-y-1/2 text-xs text-[#2A221E]/50 hover:text-[#2A221E]"
+              className="absolute right-14 top-1/2 -translate-y-1/2 text-xs text-[#201355]/50 hover:text-[#201355]"
             >
               Clear
             </button>
           )}
           <button
             type="submit"
-            className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#6B1724] hover:bg-[#821F35] text-[#FAF7F2] p-2 rounded text-xs transition-colors"
+            className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#201355] hover:bg-[#4F4789] text-[#FFFDED] p-2 rounded text-xs transition-colors"
             title="Search"
           >
-            <ArrowRight className="w-4 h-4 text-[#C5A059]" />
+            <ArrowRight className="w-4 h-4 text-[#FCE762]" />
           </button>
         </form>
 
         {/* Popular Trending Tags */}
         <div className="mt-4 flex items-center gap-2 flex-wrap">
-          <span className="text-xs font-semibold text-[#6B1724] flex items-center gap-1 uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#C5A059]" />
+          <span className="text-xs font-semibold text-[#201355] flex items-center gap-1 uppercase tracking-wider">
+            <Sparkles className="w-3.5 h-3.5 text-[#FCE762]" />
             Trending:
           </span>
           {POPULAR_SEARCHES.map((tag) => (
@@ -129,7 +129,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
                 setQuery(tag);
                 inputRef.current?.focus();
               }}
-              className="text-xs bg-white border border-[#C5A059]/40 hover:border-[#6B1724] hover:text-[#6B1724] px-2.5 py-1 rounded transition-colors text-[#2A221E]"
+              className="text-xs bg-white border border-[#FCE762]/40 hover:border-[#201355] hover:text-[#201355] px-2.5 py-1 rounded transition-colors text-[#201355]"
             >
               {tag}
             </button>
@@ -141,20 +141,20 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
       <div className="flex-1 max-w-4xl w-full mx-auto px-4 overflow-y-auto pb-12">
         {query.trim() && (
           <div>
-            <div className="flex items-center justify-between pb-3 border-b border-[#C5A059]/20 mb-4">
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#6B1724]">
+            <div className="flex items-center justify-between pb-3 border-b border-[#FCE762]/20 mb-4">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#201355]">
                 Found {filteredProducts.length} Heirloom Matches
               </span>
               <button
                 onClick={handleSearchSubmit}
-                className="text-xs text-[#C5A059] hover:underline font-semibold"
+                className="text-xs text-[#FCE762] hover:underline font-semibold"
               >
                 View all results in Catalogue &rarr;
               </button>
             </div>
 
             {filteredProducts.length === 0 ? (
-              <div className="text-center py-12 text-[#2A221E]/60">
+              <div className="text-center py-12 text-[#201355]/60">
                 <p className="text-base font-serif">No matching sarees found for "{query}".</p>
                 <p className="text-xs mt-1">Try exploring Kanjivaram, Banarasi, or Pure Silk.</p>
               </div>
@@ -164,24 +164,24 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ isOpen, onClose })
                   <div
                     key={p.id}
                     onClick={() => handleProductClick(p.id)}
-                    className="flex gap-3 p-2.5 bg-white rounded border border-[#C5A059]/30 hover:border-[#6B1724] hover:shadow-md transition-all cursor-pointer group"
+                    className="flex gap-3 p-2.5 bg-white rounded border border-[#FCE762]/30 hover:border-[#201355] hover:shadow-md transition-all cursor-pointer group"
                   >
                     <img
                       src={p.images[0]}
                       alt={p.name}
-                      className="w-16 h-20 object-cover rounded bg-[#F4ECE0]"
+                      className="w-16 h-20 object-cover rounded bg-[#FAF5DC]"
                     />
                     <div className="flex-1 flex flex-col justify-between">
                       <div>
-                        <p className="text-[10px] text-[#6B1724] font-semibold uppercase">
+                        <p className="text-[10px] text-[#201355] font-semibold uppercase">
                           {p.category}
                         </p>
-                        <h4 className="font-serif text-sm font-bold text-[#2A221E] group-hover:text-[#6B1724] line-clamp-1">
+                        <h4 className="font-serif text-sm font-bold text-[#201355] group-hover:text-[#201355] line-clamp-1">
                           {p.name}
                         </h4>
-                        <p className="text-[11px] text-[#2A221E]/60 line-clamp-1">{p.fabric}</p>
+                        <p className="text-[11px] text-[#201355]/60 line-clamp-1">{p.fabric}</p>
                       </div>
-                      <span className="font-serif text-sm font-bold text-[#6B1724]">
+                      <span className="font-serif text-sm font-bold text-[#201355]">
                         {formatPrice(p.price)}
                       </span>
                     </div>

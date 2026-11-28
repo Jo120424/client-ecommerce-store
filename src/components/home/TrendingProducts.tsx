@@ -13,27 +13,27 @@ export const TrendingProducts: React.FC<TrendingProductsProps> = ({ onQuickView 
   const trendingProducts = PRODUCTS_DATA.filter((p) => p.isTrending || p.isBestseller).slice(0, 8);
 
   return (
-    <section className="py-20 bg-[#FAF7F2] border-b border-[#C5A059]/20">
+    <section className="py-20 bg-[#FFFDED] border-b border-[#FCE762]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div className="space-y-2">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#C5A059] flex items-center gap-1.5">
-              <Flame className="w-4 h-4 text-[#C5A059]" />
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#4F4789] flex items-center gap-1.5">
+              <Flame className="w-4 h-4 text-[#FFB17A]" />
               <span>Connoisseur Favorites</span>
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#6B1724]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#201355]">
               Trending & Most Cherished Heirlooms
             </h2>
-            <div className="w-12 h-0.5 bg-[#C5A059]" />
+            <div className="w-12 h-0.5 bg-[#FFB17A]" />
           </div>
           <Link
             to="/shop"
-            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest font-semibold text-[#6B1724] hover:text-[#821F35] mt-4 md:mt-0 group"
+            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest font-semibold text-[#201355] hover:text-[#4F4789] mt-4 md:mt-0 group"
           >
             <span>View All Bestsellers</span>
-            <ArrowRight className="w-4 h-4 text-[#C5A059] group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="w-4 h-4 text-[#FCE762] group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
 

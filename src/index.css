@@ -5,8 +5,8 @@
 @layer base {
   html {
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    color: #26201D;
-    background-color: #FAF7F2;
+    color: #201355;
+    background-color: #FFFDED;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -24,16 +24,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F4ECE0;
+  background: #FAF5DC;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #C5A059;
+  background: #FCE762;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #6B1724;
+  background: #201355;
 }
 
 /* Subtle gold border shimmer */
@@ -42,7 +42,7 @@
 }
 
 .gold-border-strong {
-  border-color: #C5A059;
+  border-color: #FCE762;
 }
 
 /* Image zoom effect on hover */
